@@ -1,0 +1,45 @@
+# Sobe tudo na VPS: banco de dados, plataforma e o Caddy (HTTPS automático).
+services:
+  banco:
+    image: postgres:16-alpine
+    restart: unless-stopped
+    environment:
+      POSTGRES_USER: mentoria
+      POSTGRES_PASSWORD: ${BANCO_SENHA:?defina BANCO_SENHA no .env}
+      POSTGRES_DB: mentoria
+    volumes:
+      - banco:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U mentoria"]
+      interval: 5s
+      retries: 10
+
+  app:
+    build: .
+    restart: unless-stopped
+    env_file: .env
+    environment:
+      DATABASE_URL: postgres://mentoria:${BANCO_SENHA}@banco:5432/mentoria
+    depends_on:
+      banco:
+        condition: service_healthy
+
+  caddy:
+    image: caddy:2-alpine
+    restart: unless-stopped
+    ports:
+      - "80:80"
+      - "443:443"
+    environment:
+      DOMINIO: ${DOMINIO:?defina DOMINIO no .env}
+    volumes:
+      - ./deploy/Caddyfile:/etc/caddy/Caddyfile:ro
+      - caddy_dados:/data
+      - caddy_config:/config
+    depends_on:
+      - app
+
+volumes:
+  banco:
+  caddy_dados:
+  caddy_config:

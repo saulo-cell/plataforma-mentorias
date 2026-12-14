@@ -1,0 +1,81 @@
+import {
+  pgTable, pgEnum, uuid, text, boolean, timestamp, date, integer, uniqueIndex, index,
+} from "drizzle-orm/pg-core";
+
+export const papelEnum = pgEnum("papel", ["dono", "admin", "aluna"]);
+export const statusMatriculaEnum = pgEnum("status_matricula", ["ativa", "bloqueada"]);
+export const tipoTokenEnum = pgEnum("tipo_token", ["convite", "redefinir"]);
+
+/** Pessoas que entram na plataforma: Saulo (dono), administradores e alunas. */
+export const usuarios = pgTable("usuarios", {
+  id: uuid("id").primaryKey().defaultRandom(),
+  nome: text("nome").notNull(),
+  email: text("email").notNull(),
+  telefone: text("telefone"),
+  empresa: text("empresa"),
+  senhaHash: text("senha_hash"),
+  papel: papelEnum("papel").notNull().default("aluna"),
+  /** Permissões de administradores (o dono tem todas). */
+  permissoes: text("permissoes").array().notNull().default([]),
+  ativo: boolean("ativo").notNull().default(true),
+  ultimoAcesso: timestamp("ultimo_acesso", { withTimezone: true }),
+  criadoEm: timestamp("criado_em", { withTimezone: true }).notNull().defaultNow(),
+}, (t) => [uniqueIndex("usuarios_email_idx").on(t.email)]);
+
+/** Cada mentoria da plataforma (Pentagrama, Eu Sou o Domínio, futuras). */
+export const mentorias = pgTable("mentorias", {
+  id: uuid("id").primaryKey().defaultRandom(),
+  slug: text("slug").notNull(),
+  nome: text("nome").notNull(),
+  descricao: text("descricao"),
+  /** Se a mentoria tem a jornada "Comece aqui" com os testes de entrada. */
+  temTestes: boolean("tem_testes").notNull().default(false),
+  ativa: boolean("ativa").notNull().default(true),
+  ordem: integer("ordem").notNull().default(0),
+  criadoEm: timestamp("criado_em", { withTimezone: true }).notNull().defaultNow(),
+}, (t) => [uniqueIndex("mentorias_slug_idx").on(t.slug)]);
+
+/** Acesso de uma aluna a uma mentoria. */
+export const matriculas = pgTable("matriculas", {
+  id: uuid("id").primaryKey().defaultRandom(),
+  usuarioId: uuid("usuario_id").notNull().references(() => usuarios.id, { onDelete: "cascade" }),
+  mentoriaId: uuid("mentoria_id").notNull().references(() => mentorias.id, { onDelete: "cascade" }),
+  status: statusMatriculaEnum("status").notNull().default("ativa"),
+  /** Data final do acesso (vazio = sem prazo). */
+  acessoAte: date("acesso_ate"),
+  criadoEm: timestamp("criado_em", { withTimezone: true }).notNull().defaultNow(),
+}, (t) => [uniqueIndex("matriculas_usuario_mentoria_idx").on(t.usuarioId, t.mentoriaId)]);
+
+export const sessoes = pgTable("sessoes", {
+  /** Hash SHA-256 do token guardado no cookie. */
+  id: text("id").primaryKey(),
+  usuarioId: uuid("usuario_id").notNull().references(() => usuarios.id, { onDelete: "cascade" }),
+  expiraEm: timestamp("expira_em", { withTimezone: true }).notNull(),
+  criadoEm: timestamp("criado_em", { withTimezone: true }).notNull().defaultNow(),
+}, (t) => [index("sessoes_usuario_idx").on(t.usuarioId)]);
+
+/** Links de primeiro acesso e de redefinição de senha. */
+export const tokens = pgTable("tokens", {
+  id: uuid("id").primaryKey().defaultRandom(),
+  usuarioId: uuid("usuario_id").notNull().references(() => usuarios.id, { onDelete: "cascade" }),
+  tipo: tipoTokenEnum("tipo").notNull(),
+  tokenHash: text("token_hash").notNull(),
+  expiraEm: timestamp("expira_em", { withTimezone: true }).notNull(),
+  usadoEm: timestamp("usado_em", { withTimezone: true }),
+  criadoEm: timestamp("criado_em", { withTimezone: true }).notNull().defaultNow(),
+}, (t) => [uniqueIndex("tokens_hash_idx").on(t.tokenHash)]);
+
+/** Registro de ações na Gestão: quem fez o quê, e quando. */
+export const registroAcoes = pgTable("registro_acoes", {
+  id: uuid("id").primaryKey().defaultRandom(),
+  autorId: uuid("autor_id").references(() => usuarios.id, { onDelete: "set null" }),
+  autorNome: text("autor_nome").notNull(),
+  acao: text("acao").notNull(),
+  alvoUsuarioId: uuid("alvo_usuario_id").references(() => usuarios.id, { onDelete: "set null" }),
+  detalhe: text("detalhe"),
+  criadoEm: timestamp("criado_em", { withTimezone: true }).notNull().defaultNow(),
+}, (t) => [index("registro_criado_idx").on(t.criadoEm)]);
+
+export type Usuario = typeof usuarios.$inferSelect;
+export type Mentoria = typeof mentorias.$inferSelect;
+export type Matricula = typeof matriculas.$inferSelect;
