@@ -2,6 +2,7 @@ import Link from "next/link";
 import { exigirLogin } from "@/lib/sessao";
 import { mentoriasDe } from "@/lib/mentorias";
 import { Icone } from "@/components/Icone";
+import { progressoPorMentoria } from "@/lib/conteudo";
 
 export const metadata = { title: "Início" };
 
@@ -15,6 +16,7 @@ const rotuloSituacao = { liberada: null, bloqueada: "Acesso pausado", expirada: 
 export default async function Inicio() {
   const u = await exigirLogin();
   const mentorias = await mentoriasDe(u);
+  const progresso = await progressoPorMentoria(u.id, mentorias.filter((m) => m.situacao === "liberada").map((m) => m.id));
   return (
     <>
       <div className="head">
@@ -43,7 +45,19 @@ export default async function Inicio() {
                     {travada ? (
                       <p className="pill bad" style={{ alignSelf: "flex-start" }}><Icone nome="cadeado" /> {rotuloSituacao[m.situacao]}</p>
                     ) : (
-                      <div className="act"><Link className="btn" href={`/m/${m.slug}`}>Entrar <Icone nome="seta" /></Link></div>
+                      <>
+                        {(progresso.get(m.id)?.total ?? 0) > 0 && (() => {
+                          const p = progresso.get(m.id)!;
+                          const pct = Math.round((p.feitas / p.total) * 100);
+                          return (
+                            <div className="stack" style={{ gap: 6 }}>
+                              <div className="meta"><span>{p.feitas} de {p.total} aulas</span><span className="num">{pct}%</span></div>
+                              <div className="bar"><i style={{ width: `${pct}%` }} /></div>
+                            </div>
+                          );
+                        })()}
+                        <div className="act"><Link className="btn" href={`/m/${m.slug}`}>Entrar <Icone nome="seta" /></Link></div>
+                      </>
                     )}
                   </div>
                 </article>

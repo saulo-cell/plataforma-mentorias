@@ -1,5 +1,5 @@
 import {
-  pgTable, pgEnum, uuid, text, boolean, timestamp, date, integer, uniqueIndex, index,
+  pgTable, pgEnum, uuid, text, boolean, timestamp, date, integer, uniqueIndex, index, primaryKey,
 } from "drizzle-orm/pg-core";
 
 export const papelEnum = pgEnum("papel", ["dono", "admin", "aluna"]);
@@ -79,3 +79,51 @@ export const registroAcoes = pgTable("registro_acoes", {
 export type Usuario = typeof usuarios.$inferSelect;
 export type Mentoria = typeof mentorias.$inferSelect;
 export type Matricula = typeof matriculas.$inferSelect;
+
+/** Módulos de uma mentoria (ex.: "Fundamento", "Maestria", ou temas). */
+export const modulos = pgTable("modulos", {
+  id: uuid("id").primaryKey().defaultRandom(),
+  mentoriaId: uuid("mentoria_id").notNull().references(() => mentorias.id, { onDelete: "cascade" }),
+  titulo: text("titulo").notNull(),
+  descricao: text("descricao"),
+  ordem: integer("ordem").notNull().default(0),
+  publicado: boolean("publicado").notNull().default(false),
+  criadoEm: timestamp("criado_em", { withTimezone: true }).notNull().defaultNow(),
+}, (t) => [index("modulos_mentoria_idx").on(t.mentoriaId)]);
+
+export const aulas = pgTable("aulas", {
+  id: uuid("id").primaryKey().defaultRandom(),
+  moduloId: uuid("modulo_id").notNull().references(() => modulos.id, { onDelete: "cascade" }),
+  titulo: text("titulo").notNull(),
+  descricao: text("descricao"),
+  /** Endereço do player do Panda Video (link de incorporação). */
+  videoUrl: text("video_url"),
+  duracaoMin: integer("duracao_min"),
+  ordem: integer("ordem").notNull().default(0),
+  publicada: boolean("publicada").notNull().default(false),
+  criadoEm: timestamp("criado_em", { withTimezone: true }).notNull().defaultNow(),
+}, (t) => [index("aulas_modulo_idx").on(t.moduloId)]);
+
+/** Arquivos para a aluna baixar (PDF, planilha, áudio...), ligados a uma aula. */
+export const materiais = pgTable("materiais", {
+  id: uuid("id").primaryKey().defaultRandom(),
+  aulaId: uuid("aula_id").notNull().references(() => aulas.id, { onDelete: "cascade" }),
+  titulo: text("titulo").notNull(),
+  /** Nome do arquivo guardado na pasta de arquivos do servidor. */
+  arquivo: text("arquivo").notNull(),
+  nomeOriginal: text("nome_original").notNull(),
+  tipo: text("tipo").notNull(),
+  tamanho: integer("tamanho").notNull(),
+  criadoEm: timestamp("criado_em", { withTimezone: true }).notNull().defaultNow(),
+}, (t) => [index("materiais_aula_idx").on(t.aulaId)]);
+
+/** Aulas concluídas por cada aluna. */
+export const progresso = pgTable("progresso", {
+  usuarioId: uuid("usuario_id").notNull().references(() => usuarios.id, { onDelete: "cascade" }),
+  aulaId: uuid("aula_id").notNull().references(() => aulas.id, { onDelete: "cascade" }),
+  concluidaEm: timestamp("concluida_em", { withTimezone: true }).notNull().defaultNow(),
+}, (t) => [primaryKey({ columns: [t.usuarioId, t.aulaId] })]);
+
+export type Modulo = typeof modulos.$inferSelect;
+export type Aula = typeof aulas.$inferSelect;
+export type Material = typeof materiais.$inferSelect;

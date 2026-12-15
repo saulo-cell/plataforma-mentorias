@@ -20,6 +20,9 @@ services:
     env_file: .env
     environment:
       DATABASE_URL: postgres://mentoria:${BANCO_SENHA}@banco:5432/mentoria
+      ARQUIVOS_DIR: /app/dados/arquivos
+    volumes:
+      - arquivos:/app/dados/arquivos
     depends_on:
       banco:
         condition: service_healthy
@@ -41,5 +44,6 @@ services:
 
 volumes:
   banco:
+  arquivos:
   caddy_dados:
   caddy_config:

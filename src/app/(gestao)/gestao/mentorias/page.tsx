@@ -1,3 +1,4 @@
+import Link from "next/link";
 import { asc } from "drizzle-orm";
 import { db, schema } from "@/db";
 import { exigirGestao } from "@/lib/sessao";
@@ -29,7 +30,10 @@ export default async function Mentorias() {
       <div className="head"><div><span className="eyebrow">Gestão</span><h1>Mentorias</h1><p className="muted">Cada aluna só vê as mentorias liberadas para ela.</p></div></div>
       {mentorias.map((m) => (
         <section key={m.id} className="panel" style={{ maxWidth: 760 }}>
-          <h3>{m.nome} {!m.ativa && <span className="pill bad">Inativa</span>}</h3>
+          <div className="inline" style={{ justifyContent: "space-between" }}>
+            <h3>{m.nome} {!m.ativa && <span className="pill bad">Inativa</span>}</h3>
+            <Link className="btn small" href={`/gestao/mentorias/${m.id}`}>Módulos e aulas</Link>
+          </div>
           <FormAcao acao={salvarMentoria} botao="Salvar" classeBotao="btn ghost small"><Campos m={m} /></FormAcao>
         </section>
       ))}

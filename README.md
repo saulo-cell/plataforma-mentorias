@@ -17,9 +17,15 @@ Uma única plataforma abriga várias mentorias. Cada aluna só vê as mentorias 
   - registro de ações: quem fez o quê, e quando.
 - Permissões de administradores já previstas (alunas, acessos, financeiro, notas, cursos, admins).
 
+## Etapa 2 — aulas e progresso
+
+- Gestão monta módulos e aulas por mentoria (reordenar, rascunho/publicado).
+- Aula com vídeo do Panda Video (cola-se o link ou o código de incorporação), texto e materiais para baixar.
+- Materiais só são baixados por quem tem acesso liberado (ficam na pasta `ARQUIVOS_DIR`).
+- Aluna marca aulas como concluídas; progresso aparece para ela e na ficha da Gestão.
+
 ## Próximas etapas
 
-2. Aulas, módulos, materiais e progresso (vídeos no Panda Video).
 3. "Comece aqui": os 5 testes e a devolutiva por IA revisada pelo Saulo.
 4. Financeiro e tela de administradores.
 5. Publicação na VPS e migração das alunas.

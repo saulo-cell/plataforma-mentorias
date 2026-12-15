@@ -5,6 +5,7 @@ import { db, schema } from "@/db";
 import { exigirGestao } from "@/lib/sessao";
 import { temPermissao } from "@/lib/permissoes";
 import { situacaoDaMatricula } from "@/lib/mentorias";
+import { progressoPorMentoria } from "@/lib/conteudo";
 import { data, dataHora } from "@/lib/formato";
 import { adicionarMentoria, alterarMatricula, alternarCadastro, reenviarAcesso, salvarDadosAluna } from "@/app/actions/gestao";
 import { FormAcao } from "@/components/FormAcao";
@@ -22,6 +23,7 @@ export default async function Aluna({ params, searchParams }: { params: Promise<
   const outras = (await db.select().from(schema.mentorias).where(eq(schema.mentorias.ativa, true)).orderBy(asc(schema.mentorias.ordem)))
     .filter((m) => !mats.some((x) => x.mentoriaId === m.id));
   const historico = await db.select().from(schema.registroAcoes).where(eq(schema.registroAcoes.alvoUsuarioId, id)).orderBy(desc(schema.registroAcoes.criadoEm)).limit(20);
+  const progresso = await progressoPorMentoria(id, mats.map((m) => m.mentoriaId));
   const podeAlunas = temPermissao(eu, "alunas");
   const podeAcessos = temPermissao(eu, "acessos");
 
@@ -52,6 +54,17 @@ export default async function Aluna({ params, searchParams }: { params: Promise<
                   <span className={`pill ${s === "liberada" ? "ok" : "bad"}`}>{s === "liberada" ? "Liberada" : s === "bloqueada" ? "Pausada" : "Prazo encerrado"}</span>
                 </div>
                 <span className="muted" style={{ fontSize: 13 }}>Acesso até: {m.acessoAte ? data(m.acessoAte) : "sem prazo"}</span>
+                {(() => {
+                  const p = progresso.get(m.mentoriaId);
+                  if (!p || !p.total) return <span className="muted" style={{ fontSize: 13 }}>Progresso: ainda não há aulas publicadas.</span>;
+                  const pct = Math.round((p.feitas / p.total) * 100);
+                  return (
+                    <div className="stack" style={{ gap: 6 }}>
+                      <span style={{ fontSize: 13 }}>Progresso: <span className="num">{p.feitas} de {p.total} aulas ({pct}%)</span></span>
+                      <div className="bar"><i style={{ width: `${pct}%` }} /></div>
+                    </div>
+                  );
+                })()}
                 {podeAcessos && (
                   <div className="inline">
                     <form action={alterarMatricula}>

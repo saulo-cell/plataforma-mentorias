@@ -2,6 +2,12 @@ import Link from "next/link";
 import { notFound } from "next/navigation";
 import { exigirLogin } from "@/lib/sessao";
 import { mentoriasDe } from "@/lib/mentorias";
+import { aulasConcluidas, conteudoDaMentoria } from "@/lib/conteudo";
+import { Icone } from "@/components/Icone";
+
+function Check({ on }: { on: boolean }) {
+  return <span className={`chk${on ? " on" : ""}`} aria-hidden="true">{on && <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="3"><path d="M5 12l5 5 9-10" /></svg>}</span>;
+}
 
 export default async function PaginaMentoria({ params }: { params: Promise<{ slug: string }> }) {
   const { slug } = await params;
@@ -18,6 +24,12 @@ export default async function PaginaMentoria({ params }: { params: Promise<{ slu
       </div>
     );
   }
+  const modulos = await conteudoDaMentoria(m.id, true);
+  const todas = modulos.flatMap((x) => x.aulas);
+  const feitas = await aulasConcluidas(u.id, todas.map((a) => a.id));
+  const pct = todas.length ? Math.round((feitas.size / todas.length) * 100) : 0;
+  const proxima = todas.find((a) => !feitas.has(a.id)) ?? todas[0];
+
   return (
     <>
       <div className="head">
@@ -26,14 +38,56 @@ export default async function PaginaMentoria({ params }: { params: Promise<{ slu
           <h1>{m.nome}</h1>
           {m.descricao && <p className="muted">{m.descricao}</p>}
         </div>
+        {proxima && (
+          <Link className="btn" href={`/m/${m.slug}/aula/${proxima.id}`}>
+            {feitas.size === 0 ? "Começar" : feitas.size === todas.length ? "Rever aulas" : "Continuar de onde parei"} <Icone nome="seta" />
+          </Link>
+        )}
       </div>
+
       <div className="grid g-main">
-        <section className="panel stack">
-          <h3>Aulas e materiais</h3>
-          <p className="muted">Os módulos e aulas desta mentoria aparecem aqui em breve.</p>
+        <section className="stack">
+          {todas.length > 0 && (
+            <div className="panel stack" style={{ gap: 10 }}>
+              <div className="inline" style={{ justifyContent: "space-between" }}>
+                <span className="eyebrow">Seu progresso</span>
+                <span className="num">{feitas.size} de {todas.length} aulas · {pct}%</span>
+              </div>
+              <div className="bar" role="progressbar" aria-valuenow={pct} aria-valuemin={0} aria-valuemax={100}><i style={{ width: `${pct}%` }} /></div>
+            </div>
+          )}
+          {modulos.length === 0 ? (
+            <p className="vazio">As aulas desta mentoria aparecem aqui em breve.</p>
+          ) : (
+            <div className="modulos">
+              {modulos.map((mod, i) => {
+                const f = mod.aulas.filter((a) => feitas.has(a.id)).length;
+                return (
+                  <details key={mod.id} open={i === 0 || mod.aulas.some((a) => a.id === proxima?.id)}>
+                    <summary>
+                      <span><span className="eyebrow" style={{ display: "block" }}>Módulo {i + 1}</span>{mod.titulo}</span>
+                      <span className="muted num" style={{ fontSize: 13, whiteSpace: "nowrap" }}>{f}/{mod.aulas.length}</span>
+                    </summary>
+                    {mod.descricao && <p className="muted" style={{ fontSize: 14, padding: "0 14px 8px" }}>{mod.descricao}</p>}
+                    <ol>
+                      {mod.aulas.map((a) => (
+                        <li key={a.id}>
+                          <Link href={`/m/${m.slug}/aula/${a.id}`}>
+                            <Check on={feitas.has(a.id)} />
+                            <span style={{ flex: 1 }}>{a.titulo}</span>
+                            {a.duracaoMin ? <span className="muted num" style={{ fontSize: 12 }}>{a.duracaoMin} min</span> : null}
+                          </Link>
+                        </li>
+                      ))}
+                    </ol>
+                  </details>
+                );
+              })}
+            </div>
+          )}
         </section>
         {m.temTestes && (
-          <section className="panel stack">
+          <section className="panel stack" style={{ alignSelf: "start" }}>
             <span className="eyebrow">Comece aqui</span>
             <h3>Sua jornada de entrada</h3>
             <p className="muted">Os 5 testes de entrada serão liberados aqui. Eles formam a base da sua devolutiva individual.</p>
