@@ -236,3 +236,6 @@ details.excluir > summary::-webkit-details-marker{display:none}
 @media (max-width:1050px){.aula-layout{grid-template-columns:minmax(0,1fr)}}
 .material{display:flex;gap:12px;align-items:center;padding:10px 12px;border:1px solid var(--line);border-radius:10px;text-decoration:none;color:var(--fg)}
 .material:hover{border-color:var(--accent)}
+.ferramentas{display:flex;flex-direction:column;gap:8px}
+.ferramenta{display:flex;gap:12px;align-items:center;padding:10px 12px;border:1px solid var(--line);border-radius:10px;flex-wrap:wrap}
+.ferramenta a:not(.btn){color:var(--accent)}

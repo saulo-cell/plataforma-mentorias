@@ -8,7 +8,10 @@ export default async function AlunaLayout({ children }: { children: React.ReactN
   const mentorias = await mentoriasDe(u);
   const itens: ItemMenu[] = [
     { href: "/inicio", rotulo: "Início", icone: "casa", exato: true },
-    ...mentorias.filter((m) => m.situacao === "liberada").map((m) => ({ href: `/m/${m.slug}`, rotulo: m.nome, icone: "livro" as const })),
+    ...mentorias.filter((m) => m.situacao === "liberada").flatMap((m, _i, lib) => [
+      { href: `/m/${m.slug}`, rotulo: m.nome, icone: "livro" as const, exceto: `/m/${m.slug}/ferramentas` },
+      { href: `/m/${m.slug}/ferramentas`, rotulo: lib.length > 1 ? `Ferramentas · ${m.nome}` : "Ferramentas", icone: "lista" as const },
+    ]),
   ];
   return <Shell usuario={u} itens={itens} rotulo={u.papel === "aluna" ? "Área da mentorada" : "Visão da aluna"}>{children}</Shell>;
 }

@@ -54,7 +54,10 @@ export default async function PaginaAula({ params }: { params: Promise<{ slug: s
           {aula.descricao && <div className="panel texto-aula">{aula.descricao}</div>}
           {materiais.length > 0 && (
             <div className="panel stack">
-              <h3>Materiais</h3>
+              <div className="inline" style={{ justifyContent: "space-between" }}>
+                <h3>Ferramentas desta aula</h3>
+                <Link className="muted" style={{ fontSize: 13 }} href={`/m/${m.slug}/ferramentas`}>Ver todas as ferramentas</Link>
+              </div>
               {materiais.map((mt) => (
                 <a key={mt.id} className="material" href={`/arquivos/${mt.id}`}>
                   <span className="ico-box"><Icone nome="livro" /></span>

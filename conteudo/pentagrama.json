@@ -519,6 +519,244 @@
      ]
     }
    ]
+  },
+  {
+   "titulo": "PILAR 3 - AUTO PERFORMANCE PARA ALTA PERFORMANCE",
+   "publicado": true,
+   "pastaPanda": "F.P.C PILAR 3 - AUTO PERFORMANCE PARA ALTA PERFORMANCE",
+   "aulas": [
+    {
+     "numero": "01",
+     "titulo": "01 · Como eliminar sabotadores (parte 1)",
+     "video": "https://player-vz-3808428f-fda.tv.pandavideo.com.br/embed/?v=cbd4f764-9553-4d27-be57-f98e6bb7c949",
+     "duracaoMin": 5,
+     "publicada": true,
+     "materiais": [
+      {
+       "titulo": "Perdas e Ganhos (PDF para ler e imprimir)",
+       "arquivo": "materiais/pilar3/Perdas e Ganhos.pdf"
+      },
+      {
+       "titulo": "Perdas e Ganhos (Word para preencher)",
+       "arquivo": "materiais/pilar3/Perdas e Ganhos.docx"
+      }
+     ]
+    },
+    {
+     "numero": "02",
+     "titulo": "02 · Como eliminar sabotadores (parte 2)",
+     "video": "https://player-vz-3808428f-fda.tv.pandavideo.com.br/embed/?v=f1b19f23-7886-4c64-94c9-3bb1a1e59f02",
+     "duracaoMin": 4,
+     "publicada": true,
+     "materiais": [
+      {
+       "titulo": "Perdas e Ganhos (PDF para ler e imprimir)",
+       "arquivo": "materiais/pilar3/Perdas e Ganhos.pdf"
+      },
+      {
+       "titulo": "Perdas e Ganhos (Word para preencher)",
+       "arquivo": "materiais/pilar3/Perdas e Ganhos.docx"
+      }
+     ]
+    },
+    {
+     "numero": "03",
+     "titulo": "03 · Como eliminar sabotadores (parte 3)",
+     "video": "https://player-vz-3808428f-fda.tv.pandavideo.com.br/embed/?v=91611a4f-6b06-49ec-8607-07c36597d316",
+     "duracaoMin": 5,
+     "publicada": true,
+     "materiais": [
+      {
+       "titulo": "Perdas e Ganhos (PDF para ler e imprimir)",
+       "arquivo": "materiais/pilar3/Perdas e Ganhos.pdf"
+      },
+      {
+       "titulo": "Perdas e Ganhos (Word para preencher)",
+       "arquivo": "materiais/pilar3/Perdas e Ganhos.docx"
+      }
+     ]
+    },
+    {
+     "numero": "04",
+     "titulo": "04 · Como eliminar sabotadores (extra)",
+     "video": "https://player-vz-3808428f-fda.tv.pandavideo.com.br/embed/?v=748daf20-6b67-42f0-a86f-973821747e63",
+     "duracaoMin": 5,
+     "publicada": true,
+     "materiais": [
+      {
+       "titulo": "Perdas e Ganhos (PDF para ler e imprimir)",
+       "arquivo": "materiais/pilar3/Perdas e Ganhos.pdf"
+      },
+      {
+       "titulo": "Perdas e Ganhos (Word para preencher)",
+       "arquivo": "materiais/pilar3/Perdas e Ganhos.docx"
+      }
+     ]
+    },
+    {
+     "numero": "05",
+     "titulo": "05 · Ideias para entrar em ação rapidamente (parte 1)",
+     "video": "https://player-vz-3808428f-fda.tv.pandavideo.com.br/embed/?v=a224da52-f0d7-4bd1-bf2d-54a0c29f45e5",
+     "duracaoMin": 8,
+     "publicada": true,
+     "materiais": [
+      {
+       "titulo": "Planilha de Ideias para Entrar em Ação (PDF para ler e imprimir)",
+       "arquivo": "materiais/pilar2/Planilha de Ideias para Entrar em Ação.pdf"
+      },
+      {
+       "titulo": "Planilha de Ideias para Entrar em Ação (Word para preencher)",
+       "arquivo": "materiais/pilar2/Planilha de Ideias para Entrar em Ação.docx"
+      },
+      {
+       "titulo": "Plano de Ação Matriz 5W2H (PDF para ler e imprimir)",
+       "arquivo": "materiais/pilar2/Plano de Ação Matriz 5W2H.pdf"
+      },
+      {
+       "titulo": "Plano de Ação Matriz 5W2H (Word para preencher)",
+       "arquivo": "materiais/pilar2/Plano de Ação Matriz 5W2H.docx"
+      },
+      {
+       "titulo": "Plano de Ação Matriz 5W2H (Excel para preencher)",
+       "arquivo": "materiais/pilar2/Plano de Ação Matriz 5W2H.xlsx"
+      }
+     ]
+    },
+    {
+     "numero": "06",
+     "titulo": "06 · Ideias para entrar em ação rapidamente (parte 2)",
+     "video": "https://player-vz-3808428f-fda.tv.pandavideo.com.br/embed/?v=1d83bdbe-64e0-4741-8db7-9362e6665a8a",
+     "duracaoMin": 7,
+     "publicada": true,
+     "materiais": [
+      {
+       "titulo": "Planilha de Ideias para Entrar em Ação (PDF para ler e imprimir)",
+       "arquivo": "materiais/pilar2/Planilha de Ideias para Entrar em Ação.pdf"
+      },
+      {
+       "titulo": "Planilha de Ideias para Entrar em Ação (Word para preencher)",
+       "arquivo": "materiais/pilar2/Planilha de Ideias para Entrar em Ação.docx"
+      },
+      {
+       "titulo": "Plano de Ação Matriz 5W2H (PDF para ler e imprimir)",
+       "arquivo": "materiais/pilar2/Plano de Ação Matriz 5W2H.pdf"
+      },
+      {
+       "titulo": "Plano de Ação Matriz 5W2H (Word para preencher)",
+       "arquivo": "materiais/pilar2/Plano de Ação Matriz 5W2H.docx"
+      },
+      {
+       "titulo": "Plano de Ação Matriz 5W2H (Excel para preencher)",
+       "arquivo": "materiais/pilar2/Plano de Ação Matriz 5W2H.xlsx"
+      }
+     ]
+    },
+    {
+     "numero": "07",
+     "titulo": "07 · Estado atual de competências",
+     "video": "https://player-vz-3808428f-fda.tv.pandavideo.com.br/embed/?v=5c7f265e-8447-4d02-b815-cb200359eac6",
+     "duracaoMin": 8,
+     "publicada": true,
+     "materiais": [
+      {
+       "titulo": "Estado Atual de Competências (PDF para ler e imprimir)",
+       "arquivo": "materiais/pilar3/Estado Atual de Competências.pdf"
+      },
+      {
+       "titulo": "Estado Atual de Competências (Word para preencher)",
+       "arquivo": "materiais/pilar3/Estado Atual de Competências.docx"
+      }
+     ]
+    },
+    {
+     "numero": "08",
+     "titulo": "08 · Como gerar confiança para produzir mais (parte 1)",
+     "video": "https://player-vz-3808428f-fda.tv.pandavideo.com.br/embed/?v=37a01727-35ff-4567-bb04-32714d5d7bd7",
+     "duracaoMin": 7,
+     "publicada": true,
+     "materiais": [
+      {
+       "titulo": "Gerando Confiança (PDF para ler e imprimir)",
+       "arquivo": "materiais/pilar3/Gerando Confiança.pdf"
+      },
+      {
+       "titulo": "Gerando Confiança (Word para preencher)",
+       "arquivo": "materiais/pilar3/Gerando Confiança.docx"
+      }
+     ]
+    },
+    {
+     "numero": "09",
+     "titulo": "09 · Como gerar confiança para produzir mais (parte 2)",
+     "video": "https://player-vz-3808428f-fda.tv.pandavideo.com.br/embed/?v=ab23701f-3db6-41a9-aafe-4db3f55eafdd",
+     "duracaoMin": 4,
+     "publicada": true,
+     "materiais": [
+      {
+       "titulo": "Gerando Confiança (PDF para ler e imprimir)",
+       "arquivo": "materiais/pilar3/Gerando Confiança.pdf"
+      },
+      {
+       "titulo": "Gerando Confiança (Word para preencher)",
+       "arquivo": "materiais/pilar3/Gerando Confiança.docx"
+      }
+     ]
+    },
+    {
+     "numero": "10",
+     "titulo": "10 · Como medir minha evolução e resultados",
+     "video": "https://player-vz-3808428f-fda.tv.pandavideo.com.br/embed/?v=d4608106-e414-43b7-8ae2-392584e83417",
+     "duracaoMin": 5,
+     "publicada": true,
+     "materiais": [
+      {
+       "titulo": "Roda da Vida Final no Pentagrama (PDF para ler e imprimir)",
+       "arquivo": "materiais/pilar3/Roda da Vida Final no Pentagrama.pdf"
+      },
+      {
+       "titulo": "Roda da Vida Final no Pentagrama (Word para preencher)",
+       "arquivo": "materiais/pilar3/Roda da Vida Final no Pentagrama.docx"
+      },
+      {
+       "titulo": "Roda da Vida Final no Pentagrama (Excel para preencher)",
+       "arquivo": "materiais/pilar3/Roda da Vida Final no Pentagrama.xlsx"
+      },
+      {
+       "titulo": "Planilha de Satisfação e Insatisfação (PDF para ler e imprimir)",
+       "arquivo": "materiais/pilar3/Planilha de Satisfação e Insatisfação.pdf"
+      },
+      {
+       "titulo": "Planilha de Satisfação e Insatisfação (Word para preencher)",
+       "arquivo": "materiais/pilar3/Planilha de Satisfação e Insatisfação.docx"
+      }
+     ]
+    },
+    {
+     "numero": "11",
+     "titulo": "11 · Avaliando meu mentor",
+     "video": "https://player-vz-3808428f-fda.tv.pandavideo.com.br/embed/?v=2f4f5233-d5f9-4e78-a32f-15cd0eb71f68",
+     "duracaoMin": 4,
+     "publicada": true,
+     "materiais": [
+      {
+       "titulo": "Avaliação Final da Mentoria (PDF para ler e imprimir)",
+       "arquivo": "materiais/pilar3/Avaliação Final da Mentoria.pdf"
+      },
+      {
+       "titulo": "Avaliação Final da Mentoria (Word para preencher)",
+       "arquivo": "materiais/pilar3/Avaliação Final da Mentoria.docx"
+      },
+      {
+       "titulo": "Perguntas para Gerar Depoimentos (PDF para ler e imprimir)",
+       "arquivo": "materiais/pilar3/Perguntas para Gerar Depoimentos.pdf"
+      },
+      {
+       "titulo": "Perguntas para Gerar Depoimentos (Word para preencher)",
+       "arquivo": "materiais/pilar3/Perguntas para Gerar Depoimentos.docx"
+      }
+     ]
+    }
+   ]
   }
  ]
 }

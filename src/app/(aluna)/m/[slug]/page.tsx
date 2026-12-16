@@ -86,13 +86,20 @@ export default async function PaginaMentoria({ params }: { params: Promise<{ slu
             </div>
           )}
         </section>
+        <div className="stack" style={{ alignSelf: "start" }}>
+        <Link className="panel stack ferramentas-atalho" href={`/m/${m.slug}/ferramentas`} style={{ textDecoration: "none", color: "inherit" }}>
+          <span className="eyebrow">Ferramentas</span>
+          <h3>Todas as ferramentas</h3>
+          <p className="muted">Baixe qualquer ferramenta da mentoria num só lugar.</p>
+        </Link>
         {m.temTestes && (
-          <section className="panel stack" style={{ alignSelf: "start" }}>
+          <section className="panel stack">
             <span className="eyebrow">Comece aqui</span>
             <h3>Sua jornada de entrada</h3>
             <p className="muted">Os 5 testes de entrada serão liberados aqui. Eles formam a base da sua devolutiva individual.</p>
           </section>
         )}
+        </div>
       </div>
     </>
   );
