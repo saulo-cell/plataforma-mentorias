@@ -1,358 +1,524 @@
 {
-  "mentoria": "pentagrama",
-  "modulos": [
+ "mentoria": "pentagrama",
+ "modulos": [
+  {
+   "titulo": "PILAR 1 - AUTOCONHECIMENTO - QUEM SOU E QUEM ESCOLHO SER",
+   "publicado": true,
+   "pastaPanda": "F.P.C PILAR 1 - AUTOCONHECIMENTO - QUEM SOU E QUEM ESCOLHO SER",
+   "observacao": "Vídeo 10 ainda será gravado.",
+   "aulas": [
     {
-      "titulo": "PILAR 1 - AUTOCONHECIMENTO - QUEM SOU E QUEM ESCOLHO SER",
-      "publicado": true,
-      "pastaPanda": "F.P.C PILAR 1 - AUTOCONHECIMENTO - QUEM SOU E QUEM ESCOLHO SER",
-      "observacao": "Vídeo 10 ainda será gravado.",
-      "aulas": [
-        {
-          "numero": "00",
-          "titulo": "00 · Boas-vindas",
-          "video": "https://player-vz-3808428f-fda.tv.pandavideo.com.br/embed/?v=329b527e-ad6e-4a3d-a487-6f24601efbe1",
-          "duracaoMin": 2,
-          "publicada": true
-        },
-        {
-          "numero": "01",
-          "titulo": "01 · Roda da Vida (parte 1)",
-          "video": "https://player-vz-3808428f-fda.tv.pandavideo.com.br/embed/?v=0ad6b459-b172-4bcd-ac04-88b1cddef47d",
-          "duracaoMin": 10,
-          "publicada": true,
-          "materiais": [
-            {
-              "titulo": "Roda da Vida no Pentagrama (PDF para ler e imprimir)",
-              "arquivo": "materiais/pilar1/Roda da Vida no Pentagrama.pdf"
-            },
-            {
-              "titulo": "Roda da Vida no Pentagrama (Word para preencher)",
-              "arquivo": "materiais/pilar1/Roda da Vida no Pentagrama.docx"
-            }
-          ]
-        },
-        {
-          "numero": "02",
-          "titulo": "02 · Roda da Vida (parte 2)",
-          "video": "https://player-vz-3808428f-fda.tv.pandavideo.com.br/embed/?v=e3344bb5-44d4-41e3-80e2-4c4f1dcf4933",
-          "duracaoMin": 7,
-          "publicada": true
-        },
-        {
-          "numero": "03",
-          "titulo": "03 · Explicando os resultados esperados",
-          "video": "https://player-vz-3808428f-fda.tv.pandavideo.com.br/embed/?v=a3554c7e-456d-4397-ab7f-c4c369e46903",
-          "duracaoMin": 2,
-          "publicada": true,
-          "materiais": [
-            {
-              "titulo": "Como criar grandes resultados (PDF para ler e imprimir)",
-              "arquivo": "materiais/pilar1/Como criar grandes resultados.pdf"
-            },
-            {
-              "titulo": "Como criar grandes resultados (Word para preencher)",
-              "arquivo": "materiais/pilar1/Como criar grandes resultados.docx"
-            }
-          ]
-        },
-        {
-          "numero": "04",
-          "titulo": "04 · Resultados esperados",
-          "video": "https://player-vz-3808428f-fda.tv.pandavideo.com.br/embed/?v=03718f2d-fa83-47b6-b013-e9e8a24c6baa",
-          "duracaoMin": 4,
-          "publicada": true
-        },
-        {
-          "numero": "05",
-          "titulo": "05 · Fotografia dos resultados esperados",
-          "video": "https://player-vz-3808428f-fda.tv.pandavideo.com.br/embed/?v=dae676bd-b69d-4375-a836-d3c6b5157b14",
-          "duracaoMin": 5,
-          "publicada": true
-        },
-        {
-          "numero": "06",
-          "titulo": "06 · Propósito e autorresponsabilidade",
-          "video": "https://player-vz-3808428f-fda.tv.pandavideo.com.br/embed/?v=349554f1-5bbf-4197-b5c4-caa928dca9db",
-          "duracaoMin": 8,
-          "publicada": true
-        },
-        {
-          "numero": "07",
-          "titulo": "07 · Gerando comprometimento e tarefas",
-          "video": "https://player-vz-3808428f-fda.tv.pandavideo.com.br/embed/?v=ad736953-0795-4be3-b0ca-083bdbfa2ee8",
-          "duracaoMin": 9,
-          "publicada": true
-        },
-        {
-          "numero": "08",
-          "titulo": "08 · Ferramenta: Medos",
-          "video": "https://player-vz-3808428f-fda.tv.pandavideo.com.br/embed/?v=a704414f-a3c4-42c4-8307-277f2c4c0506",
-          "duracaoMin": 6,
-          "publicada": true,
-          "materiais": [
-            {
-              "titulo": "Olhando o medo de frente (PDF para ler e imprimir)",
-              "arquivo": "materiais/pilar1/Olhando o medo de frente.pdf"
-            },
-            {
-              "titulo": "Olhando o medo de frente (Word para preencher)",
-              "arquivo": "materiais/pilar1/Olhando o medo de frente.docx"
-            }
-          ]
-        },
-        {
-          "numero": "09",
-          "titulo": "09 · O que são medos",
-          "video": "https://player-vz-3808428f-fda.tv.pandavideo.com.br/embed/?v=d231ba07-76e7-4ec1-8397-8d7afefb4d2b",
-          "duracaoMin": 10,
-          "publicada": true,
-          "materiais": [
-            {
-              "titulo": "Descobrir e substituir crenças (PDF para ler e imprimir)",
-              "arquivo": "materiais/pilar1/Descobrir e substituir crenças.pdf"
-            },
-            {
-              "titulo": "Descobrir e substituir crenças (Word para preencher)",
-              "arquivo": "materiais/pilar1/Descobrir e substituir crenças.docx"
-            }
-          ]
-        },
-        {
-          "numero": "11",
-          "titulo": "11 · Identificando valores",
-          "video": "https://player-vz-3808428f-fda.tv.pandavideo.com.br/embed/?v=0f466f18-ecce-48f1-acd1-fe127ad5711a",
-          "duracaoMin": 8,
-          "publicada": true,
-          "materiais": [
-            {
-              "titulo": "Valores e qualidades (PDF para ler e imprimir)",
-              "arquivo": "materiais/pilar1/Valores e qualidades.pdf"
-            },
-            {
-              "titulo": "Valores e qualidades (Word para preencher)",
-              "arquivo": "materiais/pilar1/Valores e qualidades.docx"
-            }
-          ]
-        },
-        {
-          "numero": "12",
-          "titulo": "12 · Lista de qualidades",
-          "video": "https://player-vz-3808428f-fda.tv.pandavideo.com.br/embed/?v=2d9e1d94-e6e5-4f88-b952-e70aee1fe2b1",
-          "duracaoMin": 4,
-          "publicada": true,
-          "materiais": [
-            {
-              "titulo": "Valores e qualidades (PDF para ler e imprimir)",
-              "arquivo": "materiais/pilar1/Valores e qualidades.pdf"
-            },
-            {
-              "titulo": "Valores e qualidades (Word para preencher)",
-              "arquivo": "materiais/pilar1/Valores e qualidades.docx"
-            }
-          ]
-        },
-        {
-          "numero": "13",
-          "titulo": "13 · Explicando as qualidades",
-          "video": "https://player-vz-3808428f-fda.tv.pandavideo.com.br/embed/?v=c5487665-2a2c-49c8-b0a2-1f41f566008c",
-          "duracaoMin": 3,
-          "publicada": true,
-          "materiais": [
-            {
-              "titulo": "Valores e qualidades (PDF para ler e imprimir)",
-              "arquivo": "materiais/pilar1/Valores e qualidades.pdf"
-            },
-            {
-              "titulo": "Valores e qualidades (Word para preencher)",
-              "arquivo": "materiais/pilar1/Valores e qualidades.docx"
-            }
-          ]
-        },
-        {
-          "numero": "14",
-          "titulo": "14 · Explicando luz e sombra",
-          "video": "https://player-vz-3808428f-fda.tv.pandavideo.com.br/embed/?v=6a91786c-5b6c-41b4-bbcc-53d199376b6e",
-          "duracaoMin": 7,
-          "publicada": true,
-          "materiais": [
-            {
-              "titulo": "Valores e qualidades (PDF para ler e imprimir)",
-              "arquivo": "materiais/pilar1/Valores e qualidades.pdf"
-            },
-            {
-              "titulo": "Valores e qualidades (Word para preencher)",
-              "arquivo": "materiais/pilar1/Valores e qualidades.docx"
-            }
-          ]
-        },
-        {
-          "numero": "15",
-          "titulo": "15 · Comportamentos indesejados",
-          "video": "https://player-vz-3808428f-fda.tv.pandavideo.com.br/embed/?v=27b415b2-ec71-4c9a-a767-9ed5ffe16f4b",
-          "duracaoMin": 11,
-          "publicada": true,
-          "materiais": [
-            {
-              "titulo": "Valores e qualidades (PDF para ler e imprimir)",
-              "arquivo": "materiais/pilar1/Valores e qualidades.pdf"
-            },
-            {
-              "titulo": "Valores e qualidades (Word para preencher)",
-              "arquivo": "materiais/pilar1/Valores e qualidades.docx"
-            }
-          ]
-        },
-        {
-          "numero": "16",
-          "titulo": "16 · A importância da missão de vida",
-          "video": "https://player-vz-3808428f-fda.tv.pandavideo.com.br/embed/?v=5c5f2543-4eb2-43f6-a44c-8e4b019e91d5",
-          "duracaoMin": 6,
-          "publicada": true,
-          "materiais": [
-            {
-              "titulo": "Missão de vida (PDF para ler e imprimir)",
-              "arquivo": "materiais/pilar1/Missão de vida.pdf"
-            },
-            {
-              "titulo": "Missão de vida (Word para preencher)",
-              "arquivo": "materiais/pilar1/Missão de vida.docx"
-            }
-          ]
-        },
-        {
-          "numero": "17",
-          "titulo": "17 · Criando minha missão de vida (parte 1)",
-          "video": "https://player-vz-3808428f-fda.tv.pandavideo.com.br/embed/?v=bba1dd9b-37b8-4184-9512-41950ec9edbf",
-          "duracaoMin": 6,
-          "publicada": true
-        },
-        {
-          "numero": "18",
-          "titulo": "18 · Criando minha missão de vida (parte 2)",
-          "video": "https://player-vz-3808428f-fda.tv.pandavideo.com.br/embed/?v=fcd10d86-f632-422a-8f9b-d67d34586c9f",
-          "duracaoMin": 7,
-          "publicada": true
-        }
-      ]
+     "numero": "00",
+     "titulo": "00 · Boas-vindas",
+     "video": "https://player-vz-3808428f-fda.tv.pandavideo.com.br/embed/?v=329b527e-ad6e-4a3d-a487-6f24601efbe1",
+     "duracaoMin": 2,
+     "publicada": true
     },
     {
-      "titulo": "PILAR 2 - AUTODESENVOLVIMENTO - AUMENTANDO A QUALIDADE DE VIDA",
-      "publicado": true,
-      "pastaPanda": "F.P.C PILAR 2 - AUTODESENVOLVIMENTO - AUMENTANDO A QUALIDADE DE VIDA",
-      "aulas": [
-        {
-          "numero": "00",
-          "titulo": "00 · Abertura",
-          "video": "https://player-vz-3808428f-fda.tv.pandavideo.com.br/embed/?v=673a2372-a987-4edb-ad75-409e6db9aae6",
-          "duracaoMin": 2,
-          "publicada": true
-        },
-        {
-          "numero": "01",
-          "titulo": "01 · Descobrindo as forças: Matriz SWOT",
-          "video": "https://player-vz-3808428f-fda.tv.pandavideo.com.br/embed/?v=14e37ce8-103b-41f8-af41-06e0d114456f",
-          "duracaoMin": 7,
-          "publicada": true
-        },
-        {
-          "numero": "02",
-          "titulo": "02 · Descobrindo as fraquezas",
-          "video": "https://player-vz-3808428f-fda.tv.pandavideo.com.br/embed/?v=339bb504-eb7b-489a-bfdb-06bb8b929462",
-          "duracaoMin": 5,
-          "publicada": true
-        },
-        {
-          "numero": "03",
-          "titulo": "03 · Criando oportunidades",
-          "video": "https://player-vz-3808428f-fda.tv.pandavideo.com.br/embed/?v=d6704cb5-a028-47ea-ae27-9cd6cd70d2d0",
-          "duracaoMin": 5,
-          "publicada": true
-        },
-        {
-          "numero": "04",
-          "titulo": "04 · Identificando e blindando contra ameaças",
-          "video": "https://player-vz-3808428f-fda.tv.pandavideo.com.br/embed/?v=80a42062-09e6-44e7-88a3-84ad1ba1d094",
-          "duracaoMin": 2,
-          "publicada": true
-        },
-        {
-          "numero": "05",
-          "titulo": "05 · Explicando a ferramenta",
-          "video": "https://player-vz-3808428f-fda.tv.pandavideo.com.br/embed/?v=a24c2521-fc22-4ab6-b71b-0c78879a6e3e",
-          "duracaoMin": 9,
-          "publicada": true
-        },
-        {
-          "numero": "06",
-          "titulo": "06 · Criando programas emocionais positivos",
-          "video": "https://player-vz-3808428f-fda.tv.pandavideo.com.br/embed/?v=8b29c6f5-467f-46eb-85c2-a1d3d742f3e6",
-          "duracaoMin": 11,
-          "publicada": true
-        },
-        {
-          "numero": "07",
-          "titulo": "07 · Gestão da mudança (parte 1)",
-          "video": "https://player-vz-3808428f-fda.tv.pandavideo.com.br/embed/?v=93fa8653-2997-4ae6-99b5-45747ed0e364",
-          "duracaoMin": 4,
-          "publicada": true
-        },
-        {
-          "numero": "08",
-          "titulo": "08 · Gestão da mudança (parte 2)",
-          "video": "https://player-vz-3808428f-fda.tv.pandavideo.com.br/embed/?v=86ce2715-c175-4642-8058-abaddb5d372c",
-          "duracaoMin": 3,
-          "publicada": true
-        },
-        {
-          "numero": "09",
-          "titulo": "09 · Gestão da mudança (parte 3)",
-          "video": "https://player-vz-3808428f-fda.tv.pandavideo.com.br/embed/?v=59e2e307-a010-4ee1-b53b-f20e6dbaa3a4",
-          "duracaoMin": 2,
-          "publicada": true
-        },
-        {
-          "numero": "10",
-          "titulo": "10 · Gestão da mudança (parte 4)",
-          "video": "https://player-vz-3808428f-fda.tv.pandavideo.com.br/embed/?v=1edda80a-6370-420f-94be-f491b53c00e6",
-          "duracaoMin": 3,
-          "publicada": true
-        },
-        {
-          "numero": "11",
-          "titulo": "11 · Explicando a gestão das mudanças",
-          "video": "https://player-vz-3808428f-fda.tv.pandavideo.com.br/embed/?v=0dcdfc56-5338-44da-afe3-eaf643aaf1ae",
-          "duracaoMin": 14,
-          "publicada": true
-        },
-        {
-          "numero": "12",
-          "titulo": "12 · Percebendo as emoções",
-          "video": "https://player-vz-3808428f-fda.tv.pandavideo.com.br/embed/?v=a6e90526-c82b-4186-8245-74b9f080f374",
-          "duracaoMin": 14,
-          "publicada": true
-        },
-        {
-          "numero": "13",
-          "titulo": "13 · Explicando o poder das escolhas",
-          "video": "https://player-vz-3808428f-fda.tv.pandavideo.com.br/embed/?v=1e805407-a249-46bf-ac91-50cd48743c2f",
-          "duracaoMin": 5,
-          "publicada": true
-        },
-        {
-          "numero": "14",
-          "titulo": "14 · Pirâmide do sucesso",
-          "video": "https://player-vz-3808428f-fda.tv.pandavideo.com.br/embed/?v=2bab981f-45cb-4030-a17a-62af498ebc67",
-          "duracaoMin": 10,
-          "publicada": true
-        },
-        {
-          "numero": "15",
-          "titulo": "15 · Plano estratégico de ação",
-          "video": "https://player-vz-3808428f-fda.tv.pandavideo.com.br/embed/?v=8e0bf148-d421-4fe3-881f-18efa8de84a0",
-          "duracaoMin": 12,
-          "publicada": true
-        }
-      ]
+     "numero": "01",
+     "titulo": "01 · Roda da Vida (parte 1)",
+     "video": "https://player-vz-3808428f-fda.tv.pandavideo.com.br/embed/?v=0ad6b459-b172-4bcd-ac04-88b1cddef47d",
+     "duracaoMin": 10,
+     "publicada": true,
+     "materiais": [
+      {
+       "titulo": "Roda da Vida no Pentagrama (PDF para ler e imprimir)",
+       "arquivo": "materiais/pilar1/Roda da Vida no Pentagrama.pdf"
+      },
+      {
+       "titulo": "Roda da Vida no Pentagrama (Word para preencher)",
+       "arquivo": "materiais/pilar1/Roda da Vida no Pentagrama.docx"
+      }
+     ]
+    },
+    {
+     "numero": "02",
+     "titulo": "02 · Roda da Vida (parte 2)",
+     "video": "https://player-vz-3808428f-fda.tv.pandavideo.com.br/embed/?v=e3344bb5-44d4-41e3-80e2-4c4f1dcf4933",
+     "duracaoMin": 7,
+     "publicada": true
+    },
+    {
+     "numero": "03",
+     "titulo": "03 · Explicando os resultados esperados",
+     "video": "https://player-vz-3808428f-fda.tv.pandavideo.com.br/embed/?v=a3554c7e-456d-4397-ab7f-c4c369e46903",
+     "duracaoMin": 2,
+     "publicada": true,
+     "materiais": [
+      {
+       "titulo": "Como criar grandes resultados (PDF para ler e imprimir)",
+       "arquivo": "materiais/pilar1/Como criar grandes resultados.pdf"
+      },
+      {
+       "titulo": "Como criar grandes resultados (Word para preencher)",
+       "arquivo": "materiais/pilar1/Como criar grandes resultados.docx"
+      }
+     ]
+    },
+    {
+     "numero": "04",
+     "titulo": "04 · Resultados esperados",
+     "video": "https://player-vz-3808428f-fda.tv.pandavideo.com.br/embed/?v=03718f2d-fa83-47b6-b013-e9e8a24c6baa",
+     "duracaoMin": 4,
+     "publicada": true
+    },
+    {
+     "numero": "05",
+     "titulo": "05 · Fotografia dos resultados esperados",
+     "video": "https://player-vz-3808428f-fda.tv.pandavideo.com.br/embed/?v=dae676bd-b69d-4375-a836-d3c6b5157b14",
+     "duracaoMin": 5,
+     "publicada": true
+    },
+    {
+     "numero": "06",
+     "titulo": "06 · Propósito e autorresponsabilidade",
+     "video": "https://player-vz-3808428f-fda.tv.pandavideo.com.br/embed/?v=349554f1-5bbf-4197-b5c4-caa928dca9db",
+     "duracaoMin": 8,
+     "publicada": true
+    },
+    {
+     "numero": "07",
+     "titulo": "07 · Gerando comprometimento e tarefas",
+     "video": "https://player-vz-3808428f-fda.tv.pandavideo.com.br/embed/?v=ad736953-0795-4be3-b0ca-083bdbfa2ee8",
+     "duracaoMin": 9,
+     "publicada": true
+    },
+    {
+     "numero": "08",
+     "titulo": "08 · Ferramenta: Medos",
+     "video": "https://player-vz-3808428f-fda.tv.pandavideo.com.br/embed/?v=a704414f-a3c4-42c4-8307-277f2c4c0506",
+     "duracaoMin": 6,
+     "publicada": true,
+     "materiais": [
+      {
+       "titulo": "Olhando o medo de frente (PDF para ler e imprimir)",
+       "arquivo": "materiais/pilar1/Olhando o medo de frente.pdf"
+      },
+      {
+       "titulo": "Olhando o medo de frente (Word para preencher)",
+       "arquivo": "materiais/pilar1/Olhando o medo de frente.docx"
+      }
+     ]
+    },
+    {
+     "numero": "09",
+     "titulo": "09 · O que são medos",
+     "video": "https://player-vz-3808428f-fda.tv.pandavideo.com.br/embed/?v=d231ba07-76e7-4ec1-8397-8d7afefb4d2b",
+     "duracaoMin": 10,
+     "publicada": true,
+     "materiais": [
+      {
+       "titulo": "Descobrir e substituir crenças (PDF para ler e imprimir)",
+       "arquivo": "materiais/pilar1/Descobrir e substituir crenças.pdf"
+      },
+      {
+       "titulo": "Descobrir e substituir crenças (Word para preencher)",
+       "arquivo": "materiais/pilar1/Descobrir e substituir crenças.docx"
+      }
+     ]
+    },
+    {
+     "numero": "11",
+     "titulo": "11 · Identificando valores",
+     "video": "https://player-vz-3808428f-fda.tv.pandavideo.com.br/embed/?v=0f466f18-ecce-48f1-acd1-fe127ad5711a",
+     "duracaoMin": 8,
+     "publicada": true,
+     "materiais": [
+      {
+       "titulo": "Valores e qualidades (PDF para ler e imprimir)",
+       "arquivo": "materiais/pilar1/Valores e qualidades.pdf"
+      },
+      {
+       "titulo": "Valores e qualidades (Word para preencher)",
+       "arquivo": "materiais/pilar1/Valores e qualidades.docx"
+      }
+     ]
+    },
+    {
+     "numero": "12",
+     "titulo": "12 · Lista de qualidades",
+     "video": "https://player-vz-3808428f-fda.tv.pandavideo.com.br/embed/?v=2d9e1d94-e6e5-4f88-b952-e70aee1fe2b1",
+     "duracaoMin": 4,
+     "publicada": true,
+     "materiais": [
+      {
+       "titulo": "Valores e qualidades (PDF para ler e imprimir)",
+       "arquivo": "materiais/pilar1/Valores e qualidades.pdf"
+      },
+      {
+       "titulo": "Valores e qualidades (Word para preencher)",
+       "arquivo": "materiais/pilar1/Valores e qualidades.docx"
+      }
+     ]
+    },
+    {
+     "numero": "13",
+     "titulo": "13 · Explicando as qualidades",
+     "video": "https://player-vz-3808428f-fda.tv.pandavideo.com.br/embed/?v=c5487665-2a2c-49c8-b0a2-1f41f566008c",
+     "duracaoMin": 3,
+     "publicada": true,
+     "materiais": [
+      {
+       "titulo": "Valores e qualidades (PDF para ler e imprimir)",
+       "arquivo": "materiais/pilar1/Valores e qualidades.pdf"
+      },
+      {
+       "titulo": "Valores e qualidades (Word para preencher)",
+       "arquivo": "materiais/pilar1/Valores e qualidades.docx"
+      }
+     ]
+    },
+    {
+     "numero": "14",
+     "titulo": "14 · Explicando luz e sombra",
+     "video": "https://player-vz-3808428f-fda.tv.pandavideo.com.br/embed/?v=6a91786c-5b6c-41b4-bbcc-53d199376b6e",
+     "duracaoMin": 7,
+     "publicada": true,
+     "materiais": [
+      {
+       "titulo": "Valores e qualidades (PDF para ler e imprimir)",
+       "arquivo": "materiais/pilar1/Valores e qualidades.pdf"
+      },
+      {
+       "titulo": "Valores e qualidades (Word para preencher)",
+       "arquivo": "materiais/pilar1/Valores e qualidades.docx"
+      }
+     ]
+    },
+    {
+     "numero": "15",
+     "titulo": "15 · Comportamentos indesejados",
+     "video": "https://player-vz-3808428f-fda.tv.pandavideo.com.br/embed/?v=27b415b2-ec71-4c9a-a767-9ed5ffe16f4b",
+     "duracaoMin": 11,
+     "publicada": true,
+     "materiais": [
+      {
+       "titulo": "Valores e qualidades (PDF para ler e imprimir)",
+       "arquivo": "materiais/pilar1/Valores e qualidades.pdf"
+      },
+      {
+       "titulo": "Valores e qualidades (Word para preencher)",
+       "arquivo": "materiais/pilar1/Valores e qualidades.docx"
+      }
+     ]
+    },
+    {
+     "numero": "16",
+     "titulo": "16 · A importância da missão de vida",
+     "video": "https://player-vz-3808428f-fda.tv.pandavideo.com.br/embed/?v=5c5f2543-4eb2-43f6-a44c-8e4b019e91d5",
+     "duracaoMin": 6,
+     "publicada": true,
+     "materiais": [
+      {
+       "titulo": "Missão de vida (PDF para ler e imprimir)",
+       "arquivo": "materiais/pilar1/Missão de vida.pdf"
+      },
+      {
+       "titulo": "Missão de vida (Word para preencher)",
+       "arquivo": "materiais/pilar1/Missão de vida.docx"
+      }
+     ]
+    },
+    {
+     "numero": "17",
+     "titulo": "17 · Criando minha missão de vida (parte 1)",
+     "video": "https://player-vz-3808428f-fda.tv.pandavideo.com.br/embed/?v=bba1dd9b-37b8-4184-9512-41950ec9edbf",
+     "duracaoMin": 6,
+     "publicada": true
+    },
+    {
+     "numero": "18",
+     "titulo": "18 · Criando minha missão de vida (parte 2)",
+     "video": "https://player-vz-3808428f-fda.tv.pandavideo.com.br/embed/?v=fcd10d86-f632-422a-8f9b-d67d34586c9f",
+     "duracaoMin": 7,
+     "publicada": true
     }
-  ]
+   ]
+  },
+  {
+   "titulo": "PILAR 2 - AUTODESENVOLVIMENTO - AUMENTANDO A QUALIDADE DE VIDA",
+   "publicado": true,
+   "pastaPanda": "F.P.C PILAR 2 - AUTODESENVOLVIMENTO - AUMENTANDO A QUALIDADE DE VIDA",
+   "aulas": [
+    {
+     "numero": "00",
+     "titulo": "00 · Abertura",
+     "video": "https://player-vz-3808428f-fda.tv.pandavideo.com.br/embed/?v=673a2372-a987-4edb-ad75-409e6db9aae6",
+     "duracaoMin": 2,
+     "publicada": true
+    },
+    {
+     "numero": "01",
+     "titulo": "01 · Descobrindo as forças: Matriz SWOT",
+     "video": "https://player-vz-3808428f-fda.tv.pandavideo.com.br/embed/?v=14e37ce8-103b-41f8-af41-06e0d114456f",
+     "duracaoMin": 7,
+     "publicada": true,
+     "materiais": [
+      {
+       "titulo": "SWOT e Programas Emocionais Positivos (PDF para ler e imprimir)",
+       "arquivo": "materiais/pilar2/SWOT e Programas Emocionais Positivos.pdf"
+      },
+      {
+       "titulo": "SWOT e Programas Emocionais Positivos (Word para preencher)",
+       "arquivo": "materiais/pilar2/SWOT e Programas Emocionais Positivos.docx"
+      }
+     ]
+    },
+    {
+     "numero": "02",
+     "titulo": "02 · Descobrindo as fraquezas",
+     "video": "https://player-vz-3808428f-fda.tv.pandavideo.com.br/embed/?v=339bb504-eb7b-489a-bfdb-06bb8b929462",
+     "duracaoMin": 5,
+     "publicada": true,
+     "materiais": [
+      {
+       "titulo": "SWOT e Programas Emocionais Positivos (PDF para ler e imprimir)",
+       "arquivo": "materiais/pilar2/SWOT e Programas Emocionais Positivos.pdf"
+      },
+      {
+       "titulo": "SWOT e Programas Emocionais Positivos (Word para preencher)",
+       "arquivo": "materiais/pilar2/SWOT e Programas Emocionais Positivos.docx"
+      }
+     ]
+    },
+    {
+     "numero": "03",
+     "titulo": "03 · Criando oportunidades",
+     "video": "https://player-vz-3808428f-fda.tv.pandavideo.com.br/embed/?v=d6704cb5-a028-47ea-ae27-9cd6cd70d2d0",
+     "duracaoMin": 5,
+     "publicada": true,
+     "materiais": [
+      {
+       "titulo": "SWOT e Programas Emocionais Positivos (PDF para ler e imprimir)",
+       "arquivo": "materiais/pilar2/SWOT e Programas Emocionais Positivos.pdf"
+      },
+      {
+       "titulo": "SWOT e Programas Emocionais Positivos (Word para preencher)",
+       "arquivo": "materiais/pilar2/SWOT e Programas Emocionais Positivos.docx"
+      }
+     ]
+    },
+    {
+     "numero": "04",
+     "titulo": "04 · Identificando e blindando contra ameaças",
+     "video": "https://player-vz-3808428f-fda.tv.pandavideo.com.br/embed/?v=80a42062-09e6-44e7-88a3-84ad1ba1d094",
+     "duracaoMin": 2,
+     "publicada": true,
+     "materiais": [
+      {
+       "titulo": "SWOT e Programas Emocionais Positivos (PDF para ler e imprimir)",
+       "arquivo": "materiais/pilar2/SWOT e Programas Emocionais Positivos.pdf"
+      },
+      {
+       "titulo": "SWOT e Programas Emocionais Positivos (Word para preencher)",
+       "arquivo": "materiais/pilar2/SWOT e Programas Emocionais Positivos.docx"
+      }
+     ]
+    },
+    {
+     "numero": "05",
+     "titulo": "05 · Explicando a ferramenta",
+     "video": "https://player-vz-3808428f-fda.tv.pandavideo.com.br/embed/?v=a24c2521-fc22-4ab6-b71b-0c78879a6e3e",
+     "duracaoMin": 9,
+     "publicada": true,
+     "materiais": [
+      {
+       "titulo": "SWOT e Programas Emocionais Positivos (PDF para ler e imprimir)",
+       "arquivo": "materiais/pilar2/SWOT e Programas Emocionais Positivos.pdf"
+      },
+      {
+       "titulo": "SWOT e Programas Emocionais Positivos (Word para preencher)",
+       "arquivo": "materiais/pilar2/SWOT e Programas Emocionais Positivos.docx"
+      }
+     ]
+    },
+    {
+     "numero": "06",
+     "titulo": "06 · Criando programas emocionais positivos",
+     "video": "https://player-vz-3808428f-fda.tv.pandavideo.com.br/embed/?v=8b29c6f5-467f-46eb-85c2-a1d3d742f3e6",
+     "duracaoMin": 11,
+     "publicada": true,
+     "materiais": [
+      {
+       "titulo": "SWOT e Programas Emocionais Positivos (PDF para ler e imprimir)",
+       "arquivo": "materiais/pilar2/SWOT e Programas Emocionais Positivos.pdf"
+      },
+      {
+       "titulo": "SWOT e Programas Emocionais Positivos (Word para preencher)",
+       "arquivo": "materiais/pilar2/SWOT e Programas Emocionais Positivos.docx"
+      }
+     ]
+    },
+    {
+     "numero": "07",
+     "titulo": "07 · Gestão da mudança (parte 1)",
+     "video": "https://player-vz-3808428f-fda.tv.pandavideo.com.br/embed/?v=93fa8653-2997-4ae6-99b5-45747ed0e364",
+     "duracaoMin": 4,
+     "publicada": true,
+     "materiais": [
+      {
+       "titulo": "Gestão da Mudança e Percebendo as Emoções (PDF para ler e imprimir)",
+       "arquivo": "materiais/pilar2/Gestão da Mudança e Percebendo as Emoções.pdf"
+      },
+      {
+       "titulo": "Gestão da Mudança e Percebendo as Emoções (Word para preencher)",
+       "arquivo": "materiais/pilar2/Gestão da Mudança e Percebendo as Emoções.docx"
+      }
+     ]
+    },
+    {
+     "numero": "08",
+     "titulo": "08 · Gestão da mudança (parte 2)",
+     "video": "https://player-vz-3808428f-fda.tv.pandavideo.com.br/embed/?v=86ce2715-c175-4642-8058-abaddb5d372c",
+     "duracaoMin": 3,
+     "publicada": true,
+     "materiais": [
+      {
+       "titulo": "Gestão da Mudança e Percebendo as Emoções (PDF para ler e imprimir)",
+       "arquivo": "materiais/pilar2/Gestão da Mudança e Percebendo as Emoções.pdf"
+      },
+      {
+       "titulo": "Gestão da Mudança e Percebendo as Emoções (Word para preencher)",
+       "arquivo": "materiais/pilar2/Gestão da Mudança e Percebendo as Emoções.docx"
+      }
+     ]
+    },
+    {
+     "numero": "09",
+     "titulo": "09 · Gestão da mudança (parte 3)",
+     "video": "https://player-vz-3808428f-fda.tv.pandavideo.com.br/embed/?v=59e2e307-a010-4ee1-b53b-f20e6dbaa3a4",
+     "duracaoMin": 2,
+     "publicada": true,
+     "materiais": [
+      {
+       "titulo": "Gestão da Mudança e Percebendo as Emoções (PDF para ler e imprimir)",
+       "arquivo": "materiais/pilar2/Gestão da Mudança e Percebendo as Emoções.pdf"
+      },
+      {
+       "titulo": "Gestão da Mudança e Percebendo as Emoções (Word para preencher)",
+       "arquivo": "materiais/pilar2/Gestão da Mudança e Percebendo as Emoções.docx"
+      }
+     ]
+    },
+    {
+     "numero": "10",
+     "titulo": "10 · Gestão da mudança (parte 4)",
+     "video": "https://player-vz-3808428f-fda.tv.pandavideo.com.br/embed/?v=1edda80a-6370-420f-94be-f491b53c00e6",
+     "duracaoMin": 3,
+     "publicada": true,
+     "materiais": [
+      {
+       "titulo": "Gestão da Mudança e Percebendo as Emoções (PDF para ler e imprimir)",
+       "arquivo": "materiais/pilar2/Gestão da Mudança e Percebendo as Emoções.pdf"
+      },
+      {
+       "titulo": "Gestão da Mudança e Percebendo as Emoções (Word para preencher)",
+       "arquivo": "materiais/pilar2/Gestão da Mudança e Percebendo as Emoções.docx"
+      }
+     ]
+    },
+    {
+     "numero": "11",
+     "titulo": "11 · Explicando a gestão das mudanças",
+     "video": "https://player-vz-3808428f-fda.tv.pandavideo.com.br/embed/?v=0dcdfc56-5338-44da-afe3-eaf643aaf1ae",
+     "duracaoMin": 14,
+     "publicada": true,
+     "materiais": [
+      {
+       "titulo": "Gestão da Mudança e Percebendo as Emoções (PDF para ler e imprimir)",
+       "arquivo": "materiais/pilar2/Gestão da Mudança e Percebendo as Emoções.pdf"
+      },
+      {
+       "titulo": "Gestão da Mudança e Percebendo as Emoções (Word para preencher)",
+       "arquivo": "materiais/pilar2/Gestão da Mudança e Percebendo as Emoções.docx"
+      }
+     ]
+    },
+    {
+     "numero": "12",
+     "titulo": "12 · Percebendo as emoções",
+     "video": "https://player-vz-3808428f-fda.tv.pandavideo.com.br/embed/?v=a6e90526-c82b-4186-8245-74b9f080f374",
+     "duracaoMin": 14,
+     "publicada": true,
+     "materiais": [
+      {
+       "titulo": "Gestão da Mudança e Percebendo as Emoções (PDF para ler e imprimir)",
+       "arquivo": "materiais/pilar2/Gestão da Mudança e Percebendo as Emoções.pdf"
+      },
+      {
+       "titulo": "Gestão da Mudança e Percebendo as Emoções (Word para preencher)",
+       "arquivo": "materiais/pilar2/Gestão da Mudança e Percebendo as Emoções.docx"
+      }
+     ]
+    },
+    {
+     "numero": "13",
+     "titulo": "13 · Explicando o poder das escolhas",
+     "video": "https://player-vz-3808428f-fda.tv.pandavideo.com.br/embed/?v=1e805407-a249-46bf-ac91-50cd48743c2f",
+     "duracaoMin": 5,
+     "publicada": true,
+     "materiais": [
+      {
+       "titulo": "Mapa das Escolhas a Realizar (PDF para ler e imprimir)",
+       "arquivo": "materiais/pilar2/Mapa das Escolhas a Realizar.pdf"
+      },
+      {
+       "titulo": "Mapa das Escolhas a Realizar (Word para preencher)",
+       "arquivo": "materiais/pilar2/Mapa das Escolhas a Realizar.docx"
+      }
+     ]
+    },
+    {
+     "numero": "14",
+     "titulo": "14 · Pirâmide do sucesso",
+     "video": "https://player-vz-3808428f-fda.tv.pandavideo.com.br/embed/?v=2bab981f-45cb-4030-a17a-62af498ebc67",
+     "duracaoMin": 10,
+     "publicada": true,
+     "materiais": [
+      {
+       "titulo": "Pirâmide dos Objetivos e Metas (PDF para ler e imprimir)",
+       "arquivo": "materiais/pilar2/Pirâmide dos Objetivos e Metas.pdf"
+      },
+      {
+       "titulo": "Pirâmide dos Objetivos e Metas (Word para preencher)",
+       "arquivo": "materiais/pilar2/Pirâmide dos Objetivos e Metas.docx"
+      },
+      {
+       "titulo": "Pirâmide dos Objetivos e Metas (Excel para preencher)",
+       "arquivo": "materiais/pilar2/Pirâmide dos Objetivos e Metas.xlsx"
+      }
+     ]
+    },
+    {
+     "numero": "15",
+     "titulo": "15 · Plano estratégico de ação",
+     "video": "https://player-vz-3808428f-fda.tv.pandavideo.com.br/embed/?v=8e0bf148-d421-4fe3-881f-18efa8de84a0",
+     "duracaoMin": 12,
+     "publicada": true,
+     "materiais": [
+      {
+       "titulo": "Plano de Ação Matriz 5W2H (PDF para ler e imprimir)",
+       "arquivo": "materiais/pilar2/Plano de Ação Matriz 5W2H.pdf"
+      },
+      {
+       "titulo": "Plano de Ação Matriz 5W2H (Word para preencher)",
+       "arquivo": "materiais/pilar2/Plano de Ação Matriz 5W2H.docx"
+      },
+      {
+       "titulo": "Plano de Ação Matriz 5W2H (Excel para preencher)",
+       "arquivo": "materiais/pilar2/Plano de Ação Matriz 5W2H.xlsx"
+      },
+      {
+       "titulo": "Planilha de Ideias para Entrar em Ação (PDF para ler e imprimir)",
+       "arquivo": "materiais/pilar2/Planilha de Ideias para Entrar em Ação.pdf"
+      },
+      {
+       "titulo": "Planilha de Ideias para Entrar em Ação (Word para preencher)",
+       "arquivo": "materiais/pilar2/Planilha de Ideias para Entrar em Ação.docx"
+      }
+     ]
+    }
+   ]
+  }
+ ]
 }
