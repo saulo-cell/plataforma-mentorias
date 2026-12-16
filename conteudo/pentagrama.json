@@ -19,7 +19,17 @@
           "titulo": "01 · Roda da Vida (parte 1)",
           "video": "https://player-vz-3808428f-fda.tv.pandavideo.com.br/embed/?v=0ad6b459-b172-4bcd-ac04-88b1cddef47d",
           "duracaoMin": 10,
-          "publicada": true
+          "publicada": true,
+          "materiais": [
+            {
+              "titulo": "Roda da Vida no Pentagrama (PDF para ler e imprimir)",
+              "arquivo": "materiais/pilar1/Roda da Vida no Pentagrama.pdf"
+            },
+            {
+              "titulo": "Roda da Vida no Pentagrama (Word para preencher)",
+              "arquivo": "materiais/pilar1/Roda da Vida no Pentagrama.docx"
+            }
+          ]
         },
         {
           "numero": "02",
@@ -33,7 +43,17 @@
           "titulo": "03 · Explicando os resultados esperados",
           "video": "https://player-vz-3808428f-fda.tv.pandavideo.com.br/embed/?v=a3554c7e-456d-4397-ab7f-c4c369e46903",
           "duracaoMin": 2,
-          "publicada": true
+          "publicada": true,
+          "materiais": [
+            {
+              "titulo": "Como criar grandes resultados (PDF para ler e imprimir)",
+              "arquivo": "materiais/pilar1/Como criar grandes resultados.pdf"
+            },
+            {
+              "titulo": "Como criar grandes resultados (Word para preencher)",
+              "arquivo": "materiais/pilar1/Como criar grandes resultados.docx"
+            }
+          ]
         },
         {
           "numero": "04",
@@ -82,7 +102,17 @@
           "titulo": "11 · Identificando valores",
           "video": "https://player-vz-3808428f-fda.tv.pandavideo.com.br/embed/?v=0f466f18-ecce-48f1-acd1-fe127ad5711a",
           "duracaoMin": 8,
-          "publicada": true
+          "publicada": true,
+          "materiais": [
+            {
+              "titulo": "Valores e qualidades (PDF para ler e imprimir)",
+              "arquivo": "materiais/pilar1/Valores e qualidades.pdf"
+            },
+            {
+              "titulo": "Valores e qualidades (Word para preencher)",
+              "arquivo": "materiais/pilar1/Valores e qualidades.docx"
+            }
+          ]
         },
         {
           "numero": "12",
@@ -117,7 +147,17 @@
           "titulo": "16 · A importância da missão de vida",
           "video": "https://player-vz-3808428f-fda.tv.pandavideo.com.br/embed/?v=5c5f2543-4eb2-43f6-a44c-8e4b019e91d5",
           "duracaoMin": 6,
-          "publicada": true
+          "publicada": true,
+          "materiais": [
+            {
+              "titulo": "Missão de vida (PDF para ler e imprimir)",
+              "arquivo": "materiais/pilar1/Missão de vida.pdf"
+            },
+            {
+              "titulo": "Missão de vida (Word para preencher)",
+              "arquivo": "materiais/pilar1/Missão de vida.docx"
+            }
+          ]
         },
         {
           "numero": "17",
