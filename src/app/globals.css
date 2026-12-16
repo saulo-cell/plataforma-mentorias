@@ -239,3 +239,5 @@ details.excluir > summary::-webkit-details-marker{display:none}
 .ferramentas{display:flex;flex-direction:column;gap:8px}
 .ferramenta{display:flex;gap:12px;align-items:center;padding:10px 12px;border:1px solid var(--line);border-radius:10px;flex-wrap:wrap}
 .ferramenta a:not(.btn){color:var(--accent)}
+.menu a.sub{padding-top:4px;padding-bottom:4px;padding-left:34px;font-size:13px;margin-top:-4px}
+.menu a.sub svg{width:15px;height:15px}

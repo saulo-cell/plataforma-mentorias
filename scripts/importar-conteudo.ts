@@ -14,6 +14,9 @@ import * as schema from "../src/db/schema";
 
 type Arquivo = {
   mentoria: string;
+  /** Se a mentoria/curso ainda não existir, é criado com este nome (sem testes de entrada). */
+  nome?: string;
+  descricao?: string;
   modulos: { titulo: string; descricao?: string; publicado?: boolean; aulas: { titulo: string; video: string; duracaoMin?: number; descricao?: string; publicada?: boolean; materiais?: { titulo: string; arquivo: string }[] }[] }[];
 };
 
@@ -32,7 +35,15 @@ async function main() {
   const sql = postgres(process.env.DATABASE_URL!, { max: 1, onnotice: () => {} });
   const db = drizzle(sql, { schema });
 
-  const [mentoria] = await db.select().from(schema.mentorias).where(eq(schema.mentorias.slug, dados.mentoria));
+  let [mentoria] = await db.select().from(schema.mentorias).where(eq(schema.mentorias.slug, dados.mentoria));
+  if (!mentoria && dados.nome) {
+    const todas = await db.select({ ordem: schema.mentorias.ordem }).from(schema.mentorias);
+    [mentoria] = await db.insert(schema.mentorias).values({
+      slug: dados.mentoria, nome: dados.nome, descricao: dados.descricao ?? null, temTestes: false, ativa: true,
+      ordem: todas.reduce((m, x) => Math.max(m, x.ordem), 0) + 1,
+    }).returning();
+    console.log(`+ mentoria/curso: ${dados.nome}`);
+  }
   if (!mentoria) throw new Error(`Mentoria "${dados.mentoria}" não existe. Rode antes: npm run criar-dono`);
 
   const existentes = await db.select().from(schema.modulos).where(eq(schema.modulos.mentoriaId, mentoria.id));
