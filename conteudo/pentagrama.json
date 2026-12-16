@@ -1,0 +1,139 @@
+{
+  "mentoria": "pentagrama",
+  "modulos": [
+    {
+      "titulo": "PILAR 1 - AUTOCONHECIMENTO - QUEM SOU E QUEM ESCOLHO SER",
+      "publicado": true,
+      "pastaPanda": "F.P.C PILAR 1 - AUTOCONHECIMENTO - QUEM SOU E QUEM ESCOLHO SER",
+      "observacao": "Vídeo 10 ainda será gravado.",
+      "aulas": [
+        {
+          "numero": "00",
+          "titulo": "00 · Boas-vindas",
+          "video": "https://player-vz-3808428f-fda.tv.pandavideo.com.br/embed/?v=329b527e-ad6e-4a3d-a487-6f24601efbe1",
+          "duracaoMin": 2,
+          "publicada": true
+        },
+        {
+          "numero": "01",
+          "titulo": "01 · Roda da Vida (parte 1)",
+          "video": "https://player-vz-3808428f-fda.tv.pandavideo.com.br/embed/?v=0ad6b459-b172-4bcd-ac04-88b1cddef47d",
+          "duracaoMin": 10,
+          "publicada": true
+        },
+        {
+          "numero": "02",
+          "titulo": "02 · Roda da Vida (parte 2)",
+          "video": "https://player-vz-3808428f-fda.tv.pandavideo.com.br/embed/?v=e3344bb5-44d4-41e3-80e2-4c4f1dcf4933",
+          "duracaoMin": 7,
+          "publicada": true
+        },
+        {
+          "numero": "03",
+          "titulo": "03 · Explicando os resultados esperados",
+          "video": "https://player-vz-3808428f-fda.tv.pandavideo.com.br/embed/?v=a3554c7e-456d-4397-ab7f-c4c369e46903",
+          "duracaoMin": 2,
+          "publicada": true
+        },
+        {
+          "numero": "04",
+          "titulo": "04 · Resultados esperados",
+          "video": "https://player-vz-3808428f-fda.tv.pandavideo.com.br/embed/?v=03718f2d-fa83-47b6-b013-e9e8a24c6baa",
+          "duracaoMin": 4,
+          "publicada": true
+        },
+        {
+          "numero": "05",
+          "titulo": "05 · Fotografia dos resultados esperados",
+          "video": "https://player-vz-3808428f-fda.tv.pandavideo.com.br/embed/?v=dae676bd-b69d-4375-a836-d3c6b5157b14",
+          "duracaoMin": 5,
+          "publicada": true
+        },
+        {
+          "numero": "06",
+          "titulo": "06 · Propósito e autorresponsabilidade",
+          "video": "https://player-vz-3808428f-fda.tv.pandavideo.com.br/embed/?v=349554f1-5bbf-4197-b5c4-caa928dca9db",
+          "duracaoMin": 8,
+          "publicada": true
+        },
+        {
+          "numero": "07",
+          "titulo": "07 · Gerando comprometimento e tarefas",
+          "video": "https://player-vz-3808428f-fda.tv.pandavideo.com.br/embed/?v=ad736953-0795-4be3-b0ca-083bdbfa2ee8",
+          "duracaoMin": 9,
+          "publicada": true
+        },
+        {
+          "numero": "08",
+          "titulo": "08 · Ferramenta: Medos",
+          "video": "https://player-vz-3808428f-fda.tv.pandavideo.com.br/embed/?v=a704414f-a3c4-42c4-8307-277f2c4c0506",
+          "duracaoMin": 6,
+          "publicada": true
+        },
+        {
+          "numero": "09",
+          "titulo": "09 · O que são medos",
+          "video": "https://player-vz-3808428f-fda.tv.pandavideo.com.br/embed/?v=d231ba07-76e7-4ec1-8397-8d7afefb4d2b",
+          "duracaoMin": 10,
+          "publicada": true
+        },
+        {
+          "numero": "11",
+          "titulo": "11 · Identificando valores",
+          "video": "https://player-vz-3808428f-fda.tv.pandavideo.com.br/embed/?v=0f466f18-ecce-48f1-acd1-fe127ad5711a",
+          "duracaoMin": 8,
+          "publicada": true
+        },
+        {
+          "numero": "12",
+          "titulo": "12 · Lista de qualidades",
+          "video": "https://player-vz-3808428f-fda.tv.pandavideo.com.br/embed/?v=2d9e1d94-e6e5-4f88-b952-e70aee1fe2b1",
+          "duracaoMin": 4,
+          "publicada": true
+        },
+        {
+          "numero": "13",
+          "titulo": "13 · Explicando as qualidades",
+          "video": "https://player-vz-3808428f-fda.tv.pandavideo.com.br/embed/?v=c5487665-2a2c-49c8-b0a2-1f41f566008c",
+          "duracaoMin": 3,
+          "publicada": true
+        },
+        {
+          "numero": "14",
+          "titulo": "14 · Explicando luz e sombra",
+          "video": "https://player-vz-3808428f-fda.tv.pandavideo.com.br/embed/?v=6a91786c-5b6c-41b4-bbcc-53d199376b6e",
+          "duracaoMin": 7,
+          "publicada": true
+        },
+        {
+          "numero": "15",
+          "titulo": "15 · Comportamentos indesejados",
+          "video": "https://player-vz-3808428f-fda.tv.pandavideo.com.br/embed/?v=27b415b2-ec71-4c9a-a767-9ed5ffe16f4b",
+          "duracaoMin": 11,
+          "publicada": true
+        },
+        {
+          "numero": "16",
+          "titulo": "16 · A importância da missão de vida",
+          "video": "https://player-vz-3808428f-fda.tv.pandavideo.com.br/embed/?v=5c5f2543-4eb2-43f6-a44c-8e4b019e91d5",
+          "duracaoMin": 6,
+          "publicada": true
+        },
+        {
+          "numero": "17",
+          "titulo": "17 · Criando minha missão de vida (parte 1)",
+          "video": "https://player-vz-3808428f-fda.tv.pandavideo.com.br/embed/?v=bba1dd9b-37b8-4184-9512-41950ec9edbf",
+          "duracaoMin": 6,
+          "publicada": true
+        },
+        {
+          "numero": "18",
+          "titulo": "18 · Criando minha missão de vida (parte 2)",
+          "video": "https://player-vz-3808428f-fda.tv.pandavideo.com.br/embed/?v=fcd10d86-f632-422a-8f9b-d67d34586c9f",
+          "duracaoMin": 7,
+          "publicada": true
+        }
+      ]
+    }
+  ]
+}

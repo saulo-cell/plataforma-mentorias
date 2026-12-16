@@ -57,6 +57,18 @@ docker compose exec app npm run criar-dono   # mostra o link para o Saulo criar 
 Antes, aponte o DNS de `mentoria.sauloboccanera.com.br` (registro A) para o IP da VPS.
 O banco é atualizado sozinho a cada nova versão (pasta `drizzle/`).
 
+## Conteúdo das mentorias
+
+Os módulos e aulas ficam descritos em `conteudo/<mentoria>.json` (título, vídeo do Panda, duração).
+Para carregar na plataforma (no computador ou na VPS):
+
+```bash
+npm run importar-conteudo -- conteudo/pentagrama.json
+# na VPS: docker compose exec app npm run importar-conteudo -- conteudo/pentagrama.json
+```
+
+Pode rodar de novo sem duplicar: aulas são reconhecidas pelo vídeo.
+
 ## Mudanças no banco
 
 Altere `src/db/schema.ts` e rode `npm run db:gerar` para criar a migração.
