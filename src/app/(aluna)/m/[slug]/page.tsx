@@ -65,7 +65,7 @@ export default async function PaginaMentoria({ params }: { params: Promise<{ slu
                 return (
                   <details key={mod.id} open={i === 0 || mod.aulas.some((a) => a.id === proxima?.id)}>
                     <summary>
-                      <span><span className="eyebrow" style={{ display: "block" }}>Módulo {i + 1}</span>{mod.titulo}</span>
+                      <span><span className="eyebrow" style={{ display: "block" }}>{/^b[oô]nus/i.test(mod.titulo) ? "Bônus" : `Módulo ${i + 1}`}</span>{mod.titulo}</span>
                       <span className="muted num" style={{ fontSize: 13, whiteSpace: "nowrap" }}>{f}/{mod.aulas.length}</span>
                     </summary>
                     {mod.descricao && <p className="muted" style={{ fontSize: 14, padding: "0 14px 8px" }}>{mod.descricao}</p>}
