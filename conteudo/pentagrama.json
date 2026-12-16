@@ -139,28 +139,68 @@
           "titulo": "12 · Lista de qualidades",
           "video": "https://player-vz-3808428f-fda.tv.pandavideo.com.br/embed/?v=2d9e1d94-e6e5-4f88-b952-e70aee1fe2b1",
           "duracaoMin": 4,
-          "publicada": true
+          "publicada": true,
+          "materiais": [
+            {
+              "titulo": "Valores e qualidades (PDF para ler e imprimir)",
+              "arquivo": "materiais/pilar1/Valores e qualidades.pdf"
+            },
+            {
+              "titulo": "Valores e qualidades (Word para preencher)",
+              "arquivo": "materiais/pilar1/Valores e qualidades.docx"
+            }
+          ]
         },
         {
           "numero": "13",
           "titulo": "13 · Explicando as qualidades",
           "video": "https://player-vz-3808428f-fda.tv.pandavideo.com.br/embed/?v=c5487665-2a2c-49c8-b0a2-1f41f566008c",
           "duracaoMin": 3,
-          "publicada": true
+          "publicada": true,
+          "materiais": [
+            {
+              "titulo": "Valores e qualidades (PDF para ler e imprimir)",
+              "arquivo": "materiais/pilar1/Valores e qualidades.pdf"
+            },
+            {
+              "titulo": "Valores e qualidades (Word para preencher)",
+              "arquivo": "materiais/pilar1/Valores e qualidades.docx"
+            }
+          ]
         },
         {
           "numero": "14",
           "titulo": "14 · Explicando luz e sombra",
           "video": "https://player-vz-3808428f-fda.tv.pandavideo.com.br/embed/?v=6a91786c-5b6c-41b4-bbcc-53d199376b6e",
           "duracaoMin": 7,
-          "publicada": true
+          "publicada": true,
+          "materiais": [
+            {
+              "titulo": "Valores e qualidades (PDF para ler e imprimir)",
+              "arquivo": "materiais/pilar1/Valores e qualidades.pdf"
+            },
+            {
+              "titulo": "Valores e qualidades (Word para preencher)",
+              "arquivo": "materiais/pilar1/Valores e qualidades.docx"
+            }
+          ]
         },
         {
           "numero": "15",
           "titulo": "15 · Comportamentos indesejados",
           "video": "https://player-vz-3808428f-fda.tv.pandavideo.com.br/embed/?v=27b415b2-ec71-4c9a-a767-9ed5ffe16f4b",
           "duracaoMin": 11,
-          "publicada": true
+          "publicada": true,
+          "materiais": [
+            {
+              "titulo": "Valores e qualidades (PDF para ler e imprimir)",
+              "arquivo": "materiais/pilar1/Valores e qualidades.pdf"
+            },
+            {
+              "titulo": "Valores e qualidades (Word para preencher)",
+              "arquivo": "materiais/pilar1/Valores e qualidades.docx"
+            }
+          ]
         },
         {
           "numero": "16",
