@@ -234,6 +234,125 @@
           "publicada": true
         }
       ]
+    },
+    {
+      "titulo": "PILAR 2 - AUTODESENVOLVIMENTO - AUMENTANDO A QUALIDADE DE VIDA",
+      "publicado": true,
+      "pastaPanda": "F.P.C PILAR 2 - AUTODESENVOLVIMENTO - AUMENTANDO A QUALIDADE DE VIDA",
+      "aulas": [
+        {
+          "numero": "00",
+          "titulo": "00 · Abertura",
+          "video": "https://player-vz-3808428f-fda.tv.pandavideo.com.br/embed/?v=673a2372-a987-4edb-ad75-409e6db9aae6",
+          "duracaoMin": 2,
+          "publicada": true
+        },
+        {
+          "numero": "01",
+          "titulo": "01 · Descobrindo as forças: Matriz SWOT",
+          "video": "https://player-vz-3808428f-fda.tv.pandavideo.com.br/embed/?v=14e37ce8-103b-41f8-af41-06e0d114456f",
+          "duracaoMin": 7,
+          "publicada": true
+        },
+        {
+          "numero": "02",
+          "titulo": "02 · Descobrindo as fraquezas",
+          "video": "https://player-vz-3808428f-fda.tv.pandavideo.com.br/embed/?v=339bb504-eb7b-489a-bfdb-06bb8b929462",
+          "duracaoMin": 5,
+          "publicada": true
+        },
+        {
+          "numero": "03",
+          "titulo": "03 · Criando oportunidades",
+          "video": "https://player-vz-3808428f-fda.tv.pandavideo.com.br/embed/?v=d6704cb5-a028-47ea-ae27-9cd6cd70d2d0",
+          "duracaoMin": 5,
+          "publicada": true
+        },
+        {
+          "numero": "04",
+          "titulo": "04 · Identificando e blindando contra ameaças",
+          "video": "https://player-vz-3808428f-fda.tv.pandavideo.com.br/embed/?v=80a42062-09e6-44e7-88a3-84ad1ba1d094",
+          "duracaoMin": 2,
+          "publicada": true
+        },
+        {
+          "numero": "05",
+          "titulo": "05 · Explicando a ferramenta",
+          "video": "https://player-vz-3808428f-fda.tv.pandavideo.com.br/embed/?v=a24c2521-fc22-4ab6-b71b-0c78879a6e3e",
+          "duracaoMin": 9,
+          "publicada": true
+        },
+        {
+          "numero": "06",
+          "titulo": "06 · Criando programas emocionais positivos",
+          "video": "https://player-vz-3808428f-fda.tv.pandavideo.com.br/embed/?v=8b29c6f5-467f-46eb-85c2-a1d3d742f3e6",
+          "duracaoMin": 11,
+          "publicada": true
+        },
+        {
+          "numero": "07",
+          "titulo": "07 · Gestão da mudança (parte 1)",
+          "video": "https://player-vz-3808428f-fda.tv.pandavideo.com.br/embed/?v=93fa8653-2997-4ae6-99b5-45747ed0e364",
+          "duracaoMin": 4,
+          "publicada": true
+        },
+        {
+          "numero": "08",
+          "titulo": "08 · Gestão da mudança (parte 2)",
+          "video": "https://player-vz-3808428f-fda.tv.pandavideo.com.br/embed/?v=86ce2715-c175-4642-8058-abaddb5d372c",
+          "duracaoMin": 3,
+          "publicada": true
+        },
+        {
+          "numero": "09",
+          "titulo": "09 · Gestão da mudança (parte 3)",
+          "video": "https://player-vz-3808428f-fda.tv.pandavideo.com.br/embed/?v=59e2e307-a010-4ee1-b53b-f20e6dbaa3a4",
+          "duracaoMin": 2,
+          "publicada": true
+        },
+        {
+          "numero": "10",
+          "titulo": "10 · Gestão da mudança (parte 4)",
+          "video": "https://player-vz-3808428f-fda.tv.pandavideo.com.br/embed/?v=1edda80a-6370-420f-94be-f491b53c00e6",
+          "duracaoMin": 3,
+          "publicada": true
+        },
+        {
+          "numero": "11",
+          "titulo": "11 · Explicando a gestão das mudanças",
+          "video": "https://player-vz-3808428f-fda.tv.pandavideo.com.br/embed/?v=0dcdfc56-5338-44da-afe3-eaf643aaf1ae",
+          "duracaoMin": 14,
+          "publicada": true
+        },
+        {
+          "numero": "12",
+          "titulo": "12 · Percebendo as emoções",
+          "video": "https://player-vz-3808428f-fda.tv.pandavideo.com.br/embed/?v=a6e90526-c82b-4186-8245-74b9f080f374",
+          "duracaoMin": 14,
+          "publicada": true
+        },
+        {
+          "numero": "13",
+          "titulo": "13 · Explicando o poder das escolhas",
+          "video": "https://player-vz-3808428f-fda.tv.pandavideo.com.br/embed/?v=1e805407-a249-46bf-ac91-50cd48743c2f",
+          "duracaoMin": 5,
+          "publicada": true
+        },
+        {
+          "numero": "14",
+          "titulo": "14 · Pirâmide do sucesso",
+          "video": "https://player-vz-3808428f-fda.tv.pandavideo.com.br/embed/?v=2bab981f-45cb-4030-a17a-62af498ebc67",
+          "duracaoMin": 10,
+          "publicada": true
+        },
+        {
+          "numero": "15",
+          "titulo": "15 · Plano estratégico de ação",
+          "video": "https://player-vz-3808428f-fda.tv.pandavideo.com.br/embed/?v=8e0bf148-d421-4fe3-881f-18efa8de84a0",
+          "duracaoMin": 12,
+          "publicada": true
+        }
+      ]
     }
   ]
 }
