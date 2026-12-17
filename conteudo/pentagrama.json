@@ -118,6 +118,31 @@
      ]
     },
     {
+     "numero": "10",
+     "titulo": "10 · Libertando medos e crenças",
+     "video": "https://player-vz-3808428f-fda.tv.pandavideo.com.br/embed/?v=017b4467-fba8-4b08-b913-cd8af7374275",
+     "duracaoMin": 17,
+     "publicada": true,
+     "materiais": [
+      {
+       "titulo": "Olhando o medo de frente (PDF para ler e imprimir)",
+       "arquivo": "materiais/pilar1/Olhando o medo de frente.pdf"
+      },
+      {
+       "titulo": "Olhando o medo de frente (Word para preencher)",
+       "arquivo": "materiais/pilar1/Olhando o medo de frente.docx"
+      },
+      {
+       "titulo": "Descobrir e substituir crenças (PDF para ler e imprimir)",
+       "arquivo": "materiais/pilar1/Descobrir e substituir crenças.pdf"
+      },
+      {
+       "titulo": "Descobrir e substituir crenças (Word para preencher)",
+       "arquivo": "materiais/pilar1/Descobrir e substituir crenças.docx"
+      }
+     ]
+    },
+    {
      "numero": "11",
      "titulo": "11 · Identificando valores",
      "video": "https://player-vz-3808428f-fda.tv.pandavideo.com.br/embed/?v=0f466f18-ecce-48f1-acd1-fe127ad5711a",
