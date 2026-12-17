@@ -140,7 +140,9 @@ export async function salvarMentoria(_: EstadoGestao, f: FormData): Promise<Esta
   const nome = texto(f, "nome");
   if (nome.length < 2) return { erro: "Informe o nome da mentoria." };
   const slug = slugify(texto(f, "slug") || nome);
-  const valores = { nome, slug, descricao: opcional(f, "descricao"), temTestes: f.get("temTestes") === "on", ativa: id ? f.get("ativa") === "on" : true };
+  const valores = { nome, slug, descricao: opcional(f, "descricao"), temTestes: f.get("temTestes") === "on", ativa: id ? f.get("ativa") === "on" : true,
+    bonusDe: (texto(f, "bonusDe") || null) as string | null };
+  if (valores.bonusDe && valores.bonusDe === id) return { erro: "Uma mentoria não pode ser bônus dela mesma." };
   const [conflito] = await db.select({ id: schema.mentorias.id }).from(schema.mentorias).where(eq(schema.mentorias.slug, slug));
   if (conflito && conflito.id !== id) return { erro: "Já existe uma mentoria com este endereço." };
   if (id) {

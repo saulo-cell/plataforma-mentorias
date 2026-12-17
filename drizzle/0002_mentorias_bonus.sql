@@ -1,0 +1,2 @@
+ALTER TABLE "mentorias" ADD COLUMN "bonus_de" uuid;--> statement-breakpoint
+ALTER TABLE "mentorias" ADD CONSTRAINT "mentorias_bonus_de_mentorias_id_fk" FOREIGN KEY ("bonus_de") REFERENCES "public"."mentorias"("id") ON DELETE set null ON UPDATE no action;

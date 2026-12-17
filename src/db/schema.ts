@@ -1,5 +1,5 @@
 import {
-  pgTable, pgEnum, uuid, text, boolean, timestamp, date, integer, uniqueIndex, index, primaryKey,
+  pgTable, pgEnum, uuid, text, boolean, timestamp, date, integer, uniqueIndex, index, primaryKey, type AnyPgColumn,
 } from "drizzle-orm/pg-core";
 
 export const papelEnum = pgEnum("papel", ["dono", "admin", "aluna"]);
@@ -32,6 +32,8 @@ export const mentorias = pgTable("mentorias", {
   temTestes: boolean("tem_testes").notNull().default(false),
   ativa: boolean("ativa").notNull().default(true),
   ordem: integer("ordem").notNull().default(0),
+  /** Bônus de outra mentoria: quem tem acesso a ela também vê este curso, com o mesmo prazo e situação. */
+  bonusDe: uuid("bonus_de").references((): AnyPgColumn => mentorias.id, { onDelete: "set null" }),
   criadoEm: timestamp("criado_em", { withTimezone: true }).notNull().defaultNow(),
 }, (t) => [uniqueIndex("mentorias_slug_idx").on(t.slug)]);
 

@@ -17,6 +17,8 @@ type Arquivo = {
   /** Se a mentoria/curso ainda não existir, é criado com este nome (sem testes de entrada). */
   nome?: string;
   descricao?: string;
+  /** Slug da mentoria principal, se este curso for bônus dela. */
+  bonusDe?: string;
   modulos: { titulo: string; descricao?: string; publicado?: boolean; aulas: { titulo: string; video: string; duracaoMin?: number; descricao?: string; publicada?: boolean; materiais?: { titulo: string; arquivo: string }[] }[] }[];
 };
 
@@ -43,6 +45,11 @@ async function main() {
       ordem: todas.reduce((m, x) => Math.max(m, x.ordem), 0) + 1,
     }).returning();
     console.log(`+ mentoria/curso: ${dados.nome}`);
+  }
+  if (mentoria && dados.bonusDe !== undefined) {
+    const [pai] = await db.select().from(schema.mentorias).where(eq(schema.mentorias.slug, dados.bonusDe));
+    if (!pai) throw new Error(`Mentoria principal "${dados.bonusDe}" não existe.`);
+    if (mentoria.bonusDe !== pai.id) await db.update(schema.mentorias).set({ bonusDe: pai.id }).where(eq(schema.mentorias.id, mentoria.id));
   }
   if (!mentoria) throw new Error(`Mentoria "${dados.mentoria}" não existe. Rode antes: npm run criar-dono`);
 
