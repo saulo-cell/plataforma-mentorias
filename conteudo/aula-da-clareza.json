@@ -1,0 +1,22 @@
+{
+ "mentoria": "aula-da-clareza",
+ "nome": "Bônus 3 - Aula da Clareza",
+ 
+ "bonusDe": "pentagrama",
+ "modulos": [
+  {
+   "titulo": "AULA DA CLAREZA",
+   "publicado": true,
+   "pastaPanda": "AULA DA CLAREZA",
+   "aulas": [
+    {
+     "numero": "01",
+     "titulo": "Aula da Clareza",
+     "video": "https://player-vz-3808428f-fda.tv.pandavideo.com.br/embed/?v=f9752a94-9ef8-47ab-8a78-844b1930252a",
+     "publicada": true,
+     "materiais": []
+    }
+   ]
+  }
+ ]
+}
